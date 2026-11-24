@@ -459,6 +459,12 @@ DATASET_TABLE_MAP = {
         "title": "Sample Hinglish Corpus",
         "order_by": "id ASC",
         "rest_order": "id.asc"
+    },
+    "pos": {
+        "table": "datasets_pos",
+        "title": "Part-of-Speech (POS) Dataset",
+        "order_by": "token_id ASC",
+        "rest_order": "token_id.asc"
     }
 }
 
@@ -532,6 +538,7 @@ def get_db_status():
         "datasets_sentiment",
         "datasets_translation",
         "datasets_sample",
+        "datasets_pos",
         "nlp_vocabulary",
         "nlp_pos_lexicon",
         "nlp_sentiment_lexicon",

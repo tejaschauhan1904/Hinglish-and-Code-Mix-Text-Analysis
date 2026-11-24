@@ -407,6 +407,7 @@ Tables to map:
 7. 'nlp_phrase_translations' (columns: phrase, translation, phrase_length, priority) -> Populates 'self.phrase_translations'. Used by: Tier 2 Idiom Substitution.
 8. 'nlp_word_translations' (columns: source_word, target_translation, category) -> Populates 'self.word_translations'. Used by: Tier 3 Lexical Substitution.
 9. 'datasets_translation' (columns: hinglish_text, english_translation, category) -> Populates 'self.parallel_translations'. Used by: Tier 1 Direct Dataset Match.
+10. 'datasets_pos' (columns: token_id, token, pos_tag, language, example_sentence) -> Benchmark dataset for Part-of-Speech evaluation.
 
 Show the flow from SQL/REST query -> memory cache attribute -> NLP feature function. Ensure syntax is valid Mermaid.
 ```

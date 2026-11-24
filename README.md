@@ -1,284 +1,253 @@
-# 🇮🇳 Hinglish Text Analyzer & NLP Suite
+# Hinglish Text Analyzer & NLP Studio
 
-A comprehensive NLP system that analyzes **Hindi-English code-mixed (Hinglish) text** written in Roman script (such as WhatsApp-style messages, social media comments, and chat conversations).
+A comprehensive, production-grade Natural Language Processing (NLP) system designed to analyze **Hindi-English code-mixed (Hinglish) text** written in Roman script (typical of WhatsApp chats, social media posts, reviews, and messaging platforms).
+
+The entire system is **100% database-driven**, powered by a **Supabase PostgreSQL** cloud backend with automatic failover to an HTTPS REST API, in-memory caching for sub-millisecond execution, and zero hardcoded linguistic data in the application code.
 
 ---
 
-## 🎯 Key Features
+## Key Features
 
 1. **Tokenization & Language Identification (LID):**
-   - Distinguishes Hindi (Roman Hindi), English, Numbers, Punctuation, and Common shared words.
-   - Detects code-mixing and calculates Hindi/English ratios.
+   - Word tokenization with punctuation separation.
+   - Word-level classification: Hindi (Romanized), English, and Shared/Unknown.
+   - Code-mixing ratio computation (Hindi % vs English %) and category labeling (*Hinglish / Code-Mixed*, *Mostly Hindi*, *Mostly English*).
 
-2. **Rule + Lexicon-Based POS Tagging:**
-   - Universal POS tagging (`NOUN`, `VERB`, `PRON`, `ADJ`, `ADV`, `AUX`, `CONJ`, `ADP`, `INTJ`).
-   - Morphological heuristics for unlisted Roman-Hindi verb inflections (`-na`, `-ne`, `-ta`, `-ti`, `-te`, `-kar`) and noun derivations (`-wala`, `-wali`).
+2. **Rule + Lexicon-Based Part-of-Speech (POS) Tagging:**
+   - Universal POS tagger (`NOUN`, `VERB`, `PRON`, `ADJ`, `ADV`, `AUX`, `CONJ`, `ADP`, `INTJ`, `PROPN`).
+   - Suffix-based morphological heuristics for unlisted Roman-Hindi verb inflections (`-ega`, `-egi`, `-enge`, `-ta`, `-ti`, `-te`, `-kar`, `-raha`).
+   - Backed by an active database lexicon of 320+ POS mappings and a dedicated 125-token POS dataset.
 
-3. **Named Entity Recognition (NER):**
-   - Identifies `PERSON`, `LOCATION`, `ORGANIZATION`, `FACILITY`, `EVENT`, and `DATE_TIME` entities.
-   - Context-dependent resolution for temporal expressions (e.g., automatically inferring whether *"kal"* refers to *Yesterday (Past)* or *Tomorrow (Future)* using verb inflections like *jayega* vs *tha*).
-   - Powered by a dedicated 50-sentence annotated NER dataset (`data/hinglish_ner_dataset.csv`).
+3. **Named Entity Recognition (NER) & Contextual Temporal Disambiguation:**
+   - Recognizes entities across `PERSON`, `LOCATION`, `ORGANIZATION`, `FACILITY`, `EVENT`, and `DATE_TIME`.
+   - **Context-aware temporal resolution:** Dynamically inspects sentence context and verb tense to determine whether ambiguous temporal indicators like *"kal"* mean **Tomorrow (Future)** or **Yesterday (Past)** (e.g., *"Tejas kal office jayega"* vs *"Tejas kal office gaya tha"*).
+   - Backed by an active gazetteer of 168+ entities and a 160-sentence curated NER dataset.
 
-4. **Keyword-Based Sentiment Analysis:**
+4. **Fine-Grained Sentiment Analysis with Negation Windowing:**
    - Detects **Positive**, **Negative**, or **Neutral** sentiment with normalized polarity scores (-1.0 to +1.0).
-   - Operates **purely via keyword lexicons and linguistic rules** — no heavy external models or API keys required.
-   - Features **negation inversion** (e.g., *"accha nahi"* flips to negative) and **intensifier scaling** (*"bahut boring"* $\rightarrow$ -1.0).
-   - Supported by a dedicated 50-sentence sentiment dataset (`data/hinglish_sentiment_dataset.csv`).
+   - **3-token backward negation window:** Inverts polarity when negators like *nahi*, *na*, *mat*, or *bina* precede sentiment cues (e.g., *"Khana accha nahi tha"* flips from positive to negative).
+   - **Intensifier and diminisher multipliers:** Scales polarity based on adverbs like *bahut*, *bohot*, *ekdum*, *super*, and *thoda*.
+   - Supported by 135+ sentiment lexicon entries and a 154-sentence sentiment dataset.
 
-5. **Hinglish to English Translation:**
-   - Multi-tiered translation: Direct dataset lookup $\rightarrow$ Semantic similarity alignment $\rightarrow$ Multi-word phrase/idiom substitution $\rightarrow$ Bilingual lexicon $\rightarrow$ Fluency post-processing.
-   - Backed by a 55+ sentence parallel translation dataset (`data/hinglish_translation_dataset.csv`).
+5. **4-Tier Hinglish-to-English Translation Engine:**
+   - **Tier 1 (Direct Match, 100% Confidence):** Exact match lookup against 170 curated parallel sentence pairs.
+   - **Tier 2 (Idiom Substitution, 90% Confidence):** Multi-word phrase and idiom replacement sorted by phrase length.
+   - **Tier 3 (Lexical Dictionary, 80% Confidence):** Bilingual word translation using 184+ database mappings.
+   - **Tier 4 (Syntactic Restructuring):** Reorders Hindi SOV (Subject-Object-Verb) patterns into standard English SVO (Subject-Verb-Object) structure with surface capitalization and punctuation polish.
 
 6. **Dual User Interfaces:**
-   - **Modern Web Studio (Recommended):** High-performance glassmorphic UI built with HTML5, CSS3, and JavaScript, backed by a Flask REST API.
-   - **Streamlit Dashboard (Alternative):** Interactive multi-tab data science dashboard with feature navigation and built-in **Dataset Explorer**.
+   - **Modern Web Studio (Recommended):** Glassmorphic interface with interactive entity chips, KPI metric cards, bilingual tokenization breakdown, and a **Dark/Light Mode** theme toggle.
+   - **Streamlit Interactive Dashboard:** Data science interface with a built-in **Dataset Explorer** for browsing all database tables.
 
 ---
 
-## 🧠 Architecture & Methodology
+## Architecture & Data Flow
 
 ```text
 User Hinglish Input
-   ↓
-Tokenization (Regex)
-   ↓
-├── Language Identification & Code-Mix Ratio
-├── Rule + Lexicon POS Tagging
-├── Named Entity Recognition (Gazetteers + Contextual Temporal Rules)
-├── Sentiment Analysis (Keyword Lexicon + Negation Inversion + Intensifiers)
-└── Hinglish-to-English Translation (Dataset Match + Phrase & Lexical Rules)
-   ↓
-Output Delivery (Flask REST API / Modern Web UI / Streamlit Dashboard)
+   │
+   ▼
+Flask API / Web Studio / Streamlit
+   │
+   ▼
+DatabaseCache (In-Memory, populated from Supabase)
+   │
+   ├─► 1. Regex Tokenizer
+   ├─► 2. Language Identification (Hindi / English / Code-Mix %)
+   ├─► 3. POS Tagger (Lexicon + Suffix Heuristics)
+   ├─► 4. NER Engine (Gazetteer + Contextual Temporal Rules)
+   ├─► 5. Sentiment Engine (Keyword Lexicon + 3-Token Negation Window)
+   └─► 6. 4-Tier Translation Engine (Direct Match -> Idioms -> Lexicon -> SVO)
+   │
+   ▼
+Consolidated JSON Response / Visual Dashboard
 ```
+
+> **For complete architecture flowcharts, database-to-cache maps, and LLM diagram prompts, see [WORKFLOW_DIAGRAMS_AND_PROMPTS.md](WORKFLOW_DIAGRAMS_AND_PROMPTS.md).**
 
 ---
 
-## 📁 Project Structure
+## Database Architecture (Supabase PostgreSQL)
+
+All datasets, lexicons, gazetteers, rules, and example queries reside in **Supabase PostgreSQL**. The application loads all rules into a high-performance in-memory cache upon startup, with automatic fallback from the PostgreSQL IPv4 pooler (port 5432) to the HTTPS REST API (port 443) if direct SQL is restricted.
+
+### Database Tables (14 Tables, 2,055 Total Records):
+
+| Table Name | Record Count | Description / Role |
+| :--- | :--- | :--- |
+| `datasets_ner` | 160 records | Annotated Hinglish sentences with token spans and entity summaries |
+| `datasets_sentiment` | 154 records | Sentences labeled with polarity scores and cue keywords |
+| `datasets_translation` | 170 records | Parallel Hinglish-to-English pairs across tech, college, travel, and daily life |
+| `datasets_sample` | 90 records | Diverse code-mixed Hinglish sentences categorized by domain |
+| `datasets_pos` | 125 records | Dedicated token-level POS tags and contextual example sentences |
+| `nlp_vocabulary` | 372 records | Bilingual Hindi and English vocabulary for Language Identification |
+| `nlp_pos_lexicon` | 320 records | Lexicon mapping words to Universal POS tags |
+| `nlp_sentiment_lexicon` | 135 records | Sentiment terms with polarity scores (-1.0 to +1.0) and emojis |
+| `nlp_sentiment_modifiers` | 34 records | Negators, intensifiers, and diminishers with dynamic weights |
+| `nlp_entities_gazetteer` | 168 records | Gazetteers for PERSON, LOCATION, ORGANIZATION, FACILITY, and EVENT |
+| `nlp_temporal_indicators` | 81 records | Temporal indicators, past markers, and future markers for context resolution |
+| `nlp_phrase_translations` | 55 records | Multi-word colloquial Hinglish idioms mapped to English |
+| `nlp_word_translations` | 184 records | Lexical Hindi-to-English word-by-word mappings |
+| `nlp_preset_examples` | 7 records | Quick preset examples for demonstration in the UI |
+
+---
+
+## Project Structure
 
 ```text
-Hinglish-and-Code-Mix-Text-Analysis/
+Hinglish_text_analyzer/
+├── .env                                # Supabase credentials (DATABASE_URL, SUPABASE_URL, API keys)
+├── run.py                              # Central application launcher (Web Studio, Streamlit, Tests, DB)
+├── generate_expanded_datasets.py       # Generator script for all expanded datasets in data/
+├── insert_expanded_data.py             # Database insertion & synchronization script
+├── WORKFLOW_DIAGRAMS_AND_PROMPTS.md    # Complete Mermaid workflow diagrams & LLM prompts
+├── requirements.txt                    # Python dependencies (Flask, psycopg2, pandas, streamlit, requests)
+├── README.md                           # Documentation & setup guide
 │
-├── .env                               # Supabase credentials (SUPABASE_URL, DATABASE_URL)
-├── run.py                             # Root application launcher (Flask / Streamlit / Tests / DB)
-├── migrate_to_supabase.py             # Database creation & seeding script (13 tables, 1,313 records)
-├── requirements.txt                   # Project dependencies (Flask, psycopg2, python-dotenv, streamlit)
-├── README.md                          # Comprehensive documentation & setup guide
+├── frontend/                           # Modern Web Studio UI
+│   ├── index.html                      # Layout with Dark/Light theme switch
+│   ├── style.css                       # Responsive glassmorphic styling & design system
+│   └── app.js                          # Dynamic API client & UI rendering logic
 │
-├── frontend/                          # Modern Web UI (HTML5, Vanilla CSS3, JavaScript)
-│   ├── index.html                     # Responsive glassmorphic layout
-│   ├── style.css                      # Design system, tokens & animations
-│   └── app.js                         # Dynamic client-side logic & API integration
+├── backend/                            # 100% Database-Powered NLP Architecture
+│   ├── __init__.py                     # Package initialization
+│   ├── db.py                           # Supabase connection manager, cache & query layer
+│   ├── server.py                       # Flask REST API server
+│   ├── analyzer.py                     # Pipeline orchestrator
+│   ├── ner_engine.py                   # Named Entity Recognition engine
+│   ├── sentiment_engine.py             # Keyword & rule-based sentiment engine
+│   ├── translation_engine.py           # 4-Tier Hinglish-to-English translation engine
+│   ├── app.py                          # Streamlit dashboard interface
+│   └── test_analyzer.py                # CLI test suite
 │
-├── backend/                           # Python NLP & API Architecture (100% DB-Powered)
-│   ├── __init__.py                    # Package initialization & exports
-│   ├── db.py                          # Supabase PostgreSQL client, queries & cache manager
-│   ├── server.py                      # Flask REST API server (serves frontend & DB endpoints)
-│   ├── analyzer.py                    # Core pipeline orchestrator (loads data from DB)
-│   ├── ner_engine.py                  # Named Entity Recognition engine (gazetteers from DB)
-│   ├── sentiment_engine.py            # Keyword & rule-based sentiment engine (lexicons from DB)
-│   ├── translation_engine.py          # Hinglish-to-English translation engine (rules from DB)
-│   ├── app.py                         # Streamlit dashboard alternative
-│   └── test_analyzer.py               # Comprehensive CLI test suite
-│
-└── data/                              # Curated NLP Datasets (Seed Sources)
-    ├── hinglish_ner_dataset.csv        # 50 sentences with labeled NER entities
-    ├── hinglish_sentiment_dataset.csv  # 50 sentences with sentiment polarities & keywords
-    ├── hinglish_translation_dataset.csv# 55+ parallel Hinglish-to-English pairs
-    └── sample_hinglish.csv             # 20 diverse sample Hinglish sentences
+└── data/                               # Seed CSV Datasets
+    ├── hinglish_ner_dataset.csv         # 160 annotated NER sentences
+    ├── hinglish_sentiment_dataset.csv   # 154 sentiment sentences with keywords
+    ├── hinglish_translation_dataset.csv # 170 parallel translation pairs
+    ├── sample_hinglish.csv              # 90 diverse sample Hinglish sentences
+    └── hinglish_pos_dataset.csv         # 125 token-level POS records
 ```
 
 ---
 
-## 🗄️ Database Architecture (Supabase PostgreSQL)
-
-All datasets, lexicons, gazetteers, rules, and example queries have been **100% shifted from the code to Supabase PostgreSQL**. There is zero hardcoded data left in the Python codebase.
-
-### Created Database Tables (13 Tables, 1,313 Records):
-1. **`datasets_ner`** (50 records): Annotated sentences, JSON entity labels, and summaries.
-2. **`datasets_sentiment`** (50 records): Sentiment classification sentences with polarity scores and cue keywords.
-3. **`datasets_translation`** (55 records): Parallel Hinglish-English dataset for semantic lookup and training.
-4. **`datasets_sample`** (20 records): Sample code-mixed text categorized by domain.
-5. **`nlp_vocabulary`** (282 records): Hindi and English lexicons for Language Identification (LID).
-6. **`nlp_pos_lexicon`** (227 records): Part-of-speech mappings (PRON, NOUN, VERB, ADJ, ADV, AUX, etc.).
-7. **`nlp_sentiment_lexicon`** (135 records): Positive and negative sentiment words with base weights + emojis.
-8. **`nlp_sentiment_modifiers`** (34 records): Negators, intensifiers, and diminishers with dynamic multipliers.
-9. **`nlp_entities_gazetteer`** (133 records): PERSON, LOCATION, ORGANIZATION, FACILITY, and EVENT gazetteers.
-10. **`nlp_temporal_indicators`** (81 records): Temporal cues, past indicators, and future indicators.
-11. **`nlp_phrase_translations`** (55 records): Conversational Hinglish phrases and idioms mapped to English.
-12. **`nlp_word_translations`** (184 records): Lexical Hindi-to-English translation mappings.
-13. **`nlp_preset_examples`** (7 records): Preset test cases and demonstration queries for the UI.
-
----
-
-## 🛠️ Tech Stack & Requirements
-
-- **Python Version:** Python 3.8+ (tested on Python 3.8, 3.9, 3.10, 3.11, 3.12, 3.13)
-- **Backend Framework:** Flask 3.0+
-- **Data Processing:** Pandas 2.0+
-- **Dashboard UI:** Streamlit 1.36+
-- **Frontend:** Semantic HTML5, Vanilla CSS3 (Glassmorphism, CSS Grid/Flexbox), JavaScript (Fetch API)
-- **Zero Heavy ML Bloat:** Fast, 100% offline, lexical & rule-based pipeline (no GPU or paid API keys needed)
-
----
-
-## 📥 Installation & Setup
-
-Follow these step-by-step instructions to clone and set up the repository on your local machine.
+## Installation & Setup
 
 ### Prerequisites
+- Python 3.8 or higher installed on your machine.
+- Git (optional, for cloning).
 
-Ensure you have the following installed:
-- [Git](https://git-scm.com/downloads)
-- [Python 3.8 or higher](https://www.python.org/downloads/)
-- `pip` (Python package installer, bundled with Python)
-
----
-
-### Step 1: Clone the Repository
-
-Open your terminal or command prompt and clone the repository:
-
+### Step 1: Clone or Navigate to the Project Directory
 ```bash
-git clone https://github.com/tejaschauhan1904/Hinglish-and-Code-Mix-Text-Analysis.git
-cd Hinglish-and-Code-Mix-Text-Analysis
+cd Hinglish_text_analyzer
 ```
-
----
 
 ### Step 2: Create and Activate a Virtual Environment
 
-It is strongly recommended to use a virtual environment to isolate project dependencies.
-
-#### On Windows (PowerShell):
+**On Windows (PowerShell):**
 ```powershell
-# Create virtual environment
 python -m venv venv
-
-# Activate virtual environment
 .\venv\Scripts\Activate.ps1
 ```
 
-> **Note for PowerShell users:** If you see an `Execution_Policies` script restriction error, run:
-> ```powershell
-> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-> ```
-> and re-run `.\venv\Scripts\Activate.ps1`.
+*(If you encounter an execution policy restriction, run `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser` and re-run the activate command.)*
 
-#### On Windows (Command Prompt `cmd.exe`):
+**On Windows (Command Prompt `cmd.exe`):**
 ```cmd
 python -m venv venv
 venv\Scripts\activate.bat
 ```
 
-#### On macOS / Linux:
+**On macOS / Linux:**
 ```bash
 python3 -m venv venv
 source venv/bin/activate
 ```
 
----
-
-### Step 3: Install Dependencies
-
-With the virtual environment activated, install the required packages:
-
+### Step 3: Install Required Dependencies
 ```bash
-pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
 ---
 
-## ▶️ Running the Application
+## How to Run the Project
 
-You can run the application in three different modes using `run.py`:
+You can run the application in any of the following modes using `run.py`:
 
-### 1. Modern Web Studio (Recommended ⭐)
-
-Launches the fast Flask REST API server and serves the responsive glassmorphic web interface.
-
+### 1. Modern Web Studio (Recommended)
+Starts the Flask server and serves the responsive web interface:
 ```bash
 python run.py
 ```
-
-- **Default URL:** Open **[http://localhost:8000](http://localhost:8000)** in your browser.
-- **Custom Port:** You can optionally pass a custom port as an argument:
+- Open your browser at **[http://localhost:8000](http://localhost:8000)**.
+- To specify a custom port:
   ```bash
-  python run.py 3000
+  python run.py 8080
   ```
-  *(Then open [http://localhost:3000](http://localhost:3000))*
 
----
-
-### 2. Streamlit Interactive Dashboard (Alternative UI)
-
-Launches the multi-tab Streamlit data science application with built-in dataset explorer.
-
+### 2. Streamlit Interactive Dashboard
+Starts the multi-tab data science interface with built-in dataset explorer:
 ```bash
 python run.py --streamlit
 ```
+- Open your browser at **[http://localhost:8501](http://localhost:8501)**.
 
-- **Default URL:** Open **[http://localhost:8501](http://localhost:8501)** in your browser.
+### 3. Check Database Connectivity & Metrics
+Inspect live Supabase connection status and row counts across all 14 tables:
+```bash
+python run.py --db-status
+```
 
----
-
-### 3. Automated CLI Test Suite
-
-Runs a suite of sanity checks and sample sentence validations across all modules:
-
+### 4. Run Automated CLI Test Suite
+Executes sanity checks across Tokenization, Language ID, POS Tagging, NER, Sentiment, and Translation:
 ```bash
 python run.py --test
 ```
 
-Expected output includes tokenization, language ratios, POS tags, NER tags (with temporal inference for words like *kal*), sentiment polarity scores, and parallel translations.
-
 ---
 
-## 🌐 REST API Endpoints
+## REST API Endpoints
 
-When running the Flask backend (`python run.py`), the following REST endpoints are available:
+When running `python run.py`, the backend exposes the following REST API:
 
-| Endpoint | Method | Payload / Params | Description |
+| Endpoint | Method | Payload / Parameters | Description |
 | :--- | :--- | :--- | :--- |
 | `/` | `GET` | None | Serves the Modern Web Studio UI |
-| `/api/analyze` | `POST` | `{"text": "Mujhe kal college jaana hai bro"}` | Complete unified NLP analysis (LID, POS, NER, Sentiment, Translation) |
+| `/api/analyze` | `POST` | `{"text": "Tejas kal Delhi office jayega"}` | Unified NLP analysis (LID, POS, NER, Sentiment, Translation) |
 | `/api/ner` | `POST` | `{"text": "Rahul kal Delhi office jayega"}` | Named Entity Recognition only |
-| `/api/sentiment` | `POST` | `{"text": "Yaar movie bahut acchi thi"}` | Sentiment polarity, score, and keywords |
-| `/api/translate` | `POST` | `{"text": "Khana khao aur so jao"}` | Hinglish to English translation |
-| `/api/datasets` | `GET` | `?name=ner` \| `sentiment` \| `translation` \| `sample` | Fetches JSON records from curated CSV datasets |
+| `/api/sentiment` | `POST` | `{"text": "Khana bilkul accha nahi tha"}` | Sentiment analysis with polarity and keywords |
+| `/api/translate` | `POST` | `{"text": "Mujhe kal college jaana hai bro"}` | Hinglish-to-English translation |
+| `/api/datasets` | `GET` | `?name=ner` \| `sentiment` \| `translation` \| `sample` \| `pos` | Returns full dataset records from Supabase |
+| `/api/db/status` | `GET` | None | Live Supabase connection status and table row counts |
+| `/api/db/refresh`| `POST`| None | Reloads the in-memory cache directly from Supabase |
 
 ---
 
-## 🧪 Benchmark Examples
+## Verification & Benchmark Examples
 
-Try these sample inputs in the Web Studio or Streamlit dashboard:
-
-| Feature | Sample Hinglish Input | Output Highlights |
+| Feature | Input Sentence | Expected Output Highlights |
 | :--- | :--- | :--- |
-| **POS Tagging** | `Mujhe kal college jaana hai bro` | `[Mujhe (PRON), kal (ADV), college (NOUN), jaana (VERB), hai (AUX), bro (NOUN)]` |
-| **Temporal NER** | `Rahul kal Delhi office jayega` | `Rahul (PERSON), kal (DATE_TIME - Future/Tomorrow), Delhi (LOCATION), office (FACILITY)` |
-| **Temporal NER** | `Rahul kal Delhi office gaya tha` | `Rahul (PERSON), kal (DATE_TIME - Past/Yesterday), Delhi (LOCATION), office (FACILITY)` |
-| **Negated Sentiment** | `Khana bilkul accha nahi tha` | `🔴 Negative (Polarity: -0.75, Negation Inversion triggered by 'nahi')` |
-| **Intensified Sentiment**| `Yaar aaj ka lecture bahut boring tha` | `🔴 Negative (Polarity: -1.0, Signal: boring, Intensifier: bahut)` |
-| **Translation** | `Mujhe kal college jaana hai bro` | `I have to go to college tomorrow, bro.` *(Direct Dataset Match)* |
-| **Translation** | `Mera laptop slow hai but theek ho jayega` | `My laptop is slow but it will be fine.` *(Phrase & Lexical Composition)* |
+| **Language ID** | `Mujhe kal college jaana hai bro` | `Hinglish / Code-Mixed` (Hindi: 66.7%, English: 33.3%) |
+| **Temporal NER (Future)** | `Tejas kal Delhi office jayega` | `Tejas` (PERSON), `kal` (DATE_TIME - Future/Tomorrow), `Delhi` (LOCATION), `office` (FACILITY) |
+| **Temporal NER (Past)** | `Tejas kal Delhi office gaya tha` | `Tejas` (PERSON), `kal` (DATE_TIME - Past/Yesterday), `Delhi` (LOCATION), `office` (FACILITY) |
+| **Negated Sentiment** | `Khana bilkul accha nahi tha` | `Negative` (Polarity: -0.75, Negation Inversion triggered by *nahi*) |
+| **Intensified Sentiment** | `Tejas ka presentation sach me kamaal aur shandar tha` | `Positive` (Polarity: +1.0, Signals: *kamaal*, *shandar*) |
+| **Direct Translation** | `Mujhe kal college jaana hai bro` | *"I have to go to college tomorrow, bro."* (Database Direct Match, 100%) |
+| **Composed Translation** | `Tejas kal Delhi office me naya project present karega` | *"Tejas tomorrow delhi office in new project present karega."* (Phrase & Lexical Composition) |
 
 ---
 
-## ❓ Troubleshooting
+## Troubleshooting
 
-- **`ModuleNotFoundError: No module named 'flask'` (or `streamlit` / `pandas`):**
-  Ensure your virtual environment is activated before running `python run.py`. You should see `(venv)` in your terminal prompt.
+- **`Name or service not known` or connection timeout:**
+  The database uses Supabase's IPv4 pooler (`aws-0-eu-west-1.pooler.supabase.com`) with automatic fallback to HTTPS REST (`cyzlijjwsjqwruywmtzh.supabase.co:443`). Ensure your device has an active internet connection to contact Supabase.
 - **Port 8000 already in use:**
-  Run on a different port:
+  Run the server on a different port:
   ```bash
   python run.py 8080
   ```
-- **Streamlit command not recognized:**
-  Run `pip install -r requirements.txt` within your active virtual environment.
-
----
-
-## 👩‍💻 NLP Course Project
-**Hinglish Text Analyzer & NLP Suite — Semester 5 NLP Project**  
-Created for Hindi-English code-mixed and Romanized text processing.
+- **Virtual environment package not found:**
+  Ensure the virtual environment is activated before running commands (`(venv)` will appear in your prompt). If dependencies are missing, re-run:
+  ```bash
+  pip install -r requirements.txt
+  ```
