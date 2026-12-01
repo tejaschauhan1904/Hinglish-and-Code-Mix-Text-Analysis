@@ -28,6 +28,18 @@ if not os.path.exists(FRONTEND_DIR):
 
 app = Flask(__name__, static_folder=FRONTEND_DIR, static_url_path="")
 
+@app.before_request
+def handle_preflight():
+    if request.method == "OPTIONS":
+        return ("", 204)
+
+@app.after_request
+def add_cors_headers(response):
+    response.headers["Access-Control-Allow-Origin"] = "*"
+    response.headers["Access-Control-Allow-Methods"] = "GET, POST, OPTIONS"
+    response.headers["Access-Control-Allow-Headers"] = "Content-Type, Authorization"
+    return response
+
 @app.route("/")
 def index():
     return send_from_directory(FRONTEND_DIR, "index.html")

@@ -10,6 +10,3 @@ python-dotenv>=1.0.0
 
 # Dataset Manipulation & Corpus Processing
 pandas>=2.0.0
-
-# Alternative Interactive Streamlit Dashboard UI
-streamlit>=1.36.0

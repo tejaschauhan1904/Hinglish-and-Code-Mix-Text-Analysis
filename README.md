@@ -35,9 +35,8 @@ The entire system is **100% database-driven**, powered by a **Supabase PostgreSQ
    - **Tier 3 (Lexical Dictionary, 80% Confidence):** Bilingual word translation using 184+ database mappings.
    - **Tier 4 (Syntactic Restructuring):** Reorders Hindi SOV (Subject-Object-Verb) patterns into standard English SVO (Subject-Verb-Object) structure with surface capitalization and punctuation polish.
 
-6. **Dual User Interfaces:**
-   - **Modern Web Studio (Recommended):** Glassmorphic interface with interactive entity chips, KPI metric cards, bilingual tokenization breakdown, and a **Dark/Light Mode** theme toggle.
-   - **Streamlit Interactive Dashboard:** Data science interface with a built-in **Dataset Explorer** for browsing all database tables.
+6. **Modern Web Interface:**
+   - **Web Studio:** Responsive HTML, CSS, and JavaScript interface featuring interactive entity chips, KPI metric cards, bilingual tokenization breakdown, a **Dataset Explorer**, and a **Dark/Light Mode** theme toggle.
 
 ---
 
@@ -47,7 +46,7 @@ The entire system is **100% database-driven**, powered by a **Supabase PostgreSQ
 User Hinglish Input
    │
    ▼
-Flask API / Web Studio / Streamlit
+Flask API / HTML-CSS-JS Web Studio
    │
    ▼
 DatabaseCache (In-Memory, populated from Supabase)
@@ -97,11 +96,11 @@ All datasets, lexicons, gazetteers, rules, and example queries reside in **Supab
 ```text
 Hinglish_text_analyzer/
 ├── .env                                # Supabase credentials (DATABASE_URL, SUPABASE_URL, API keys)
-├── run.py                              # Central application launcher (Web Studio, Streamlit, Tests, DB)
+├── run.py                              # Central application launcher (Web Studio, Tests, DB)
 ├── generate_expanded_datasets.py       # Generator script for all expanded datasets in data/
 ├── insert_expanded_data.py             # Database insertion & synchronization script
 ├── WORKFLOW_DIAGRAMS_AND_PROMPTS.md    # Complete Mermaid workflow diagrams & LLM prompts
-├── requirements.txt                    # Python dependencies (Flask, psycopg2, pandas, streamlit, requests)
+├── requirements.txt                    # Python dependencies (Flask, psycopg2, pandas, requests)
 ├── README.md                           # Documentation & setup guide
 │
 ├── frontend/                           # Modern Web Studio UI
@@ -117,7 +116,6 @@ Hinglish_text_analyzer/
 │   ├── ner_engine.py                   # Named Entity Recognition engine
 │   ├── sentiment_engine.py             # Keyword & rule-based sentiment engine
 │   ├── translation_engine.py           # 4-Tier Hinglish-to-English translation engine
-│   ├── app.py                          # Streamlit dashboard interface
 │   └── test_analyzer.py                # CLI test suite
 │
 └── data/                               # Seed CSV Datasets
@@ -174,8 +172,8 @@ pip install -r requirements.txt
 
 You can run the application in any of the following modes using `run.py`:
 
-### 1. Modern Web Studio (Recommended)
-Starts the Flask server and serves the responsive web interface:
+### 1. Modern Web Studio
+Starts the Flask server and serves the HTML, CSS, and JavaScript web interface:
 ```bash
 python run.py
 ```
@@ -185,20 +183,13 @@ python run.py
   python run.py 8080
   ```
 
-### 2. Streamlit Interactive Dashboard
-Starts the multi-tab data science interface with built-in dataset explorer:
-```bash
-python run.py --streamlit
-```
-- Open your browser at **[http://localhost:8501](http://localhost:8501)**.
-
-### 3. Check Database Connectivity & Metrics
+### 2. Check Database Connectivity & Metrics
 Inspect live Supabase connection status and row counts across all 14 tables:
 ```bash
 python run.py --db-status
 ```
 
-### 4. Run Automated CLI Test Suite
+### 3. Run Automated CLI Test Suite
 Executes sanity checks across Tokenization, Language ID, POS Tagging, NER, Sentiment, and Translation:
 ```bash
 python run.py --test

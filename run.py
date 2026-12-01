@@ -4,7 +4,6 @@ Hinglish Text Analyzer & NLP Suite - Main Application Launcher
 Usage:
   python run.py              # Start Modern Web Studio (http://localhost:8000)
   python run.py 3000         # Start Modern Web Studio on custom port
-  python run.py --streamlit  # Start Streamlit Dashboard
   python run.py --test       # Run test suite
   python run.py --migrate    # Migrate/seed all data into Supabase PostgreSQL
   python run.py --db-status  # Check Supabase database connectivity & table metrics
@@ -24,11 +23,7 @@ def main():
 
     args = sys.argv[1:]
 
-    if "--streamlit" in args:
-        print("Launching Streamlit Dashboard...")
-        app_path = os.path.join(backend_dir, "app.py")
-        subprocess.run([sys.executable, "-m", "streamlit", "run", app_path])
-    elif "--test" in args:
+    if "--test" in args:
         print("Running test suite...")
         test_path = os.path.join(backend_dir, "test_analyzer.py")
         subprocess.run([sys.executable, test_path])

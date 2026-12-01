@@ -24,6 +24,22 @@ document.addEventListener("DOMContentLoaded", () => {
     let currentFeature = "all";
     let cachedDatasetData = [];
 
+    // Resolve backend API base URL so both Flask (python run.py) and static dev servers (e.g. VS Code Live Server on :5500) work seamlessly
+    const staticDevPorts = ["5500", "5501", "5502", "5173"];
+    let apiBase = (window.location.protocol === "file:" || staticDevPorts.includes(window.location.port))
+        ? `http://${window.location.hostname || "127.0.0.1"}:8000`
+        : "";
+
+    async function apiFetch(path, options = {}) {
+        const resp = await fetch(`${apiBase}${path}`, options);
+        // Fallback if served from another static server port (e.g., python -m http.server)
+        if (!apiBase && (resp.status === 404 || resp.status === 405)) {
+            apiBase = `http://${window.location.hostname || "127.0.0.1"}:8000`;
+            return fetch(`${apiBase}${path}`, options);
+        }
+        return resp;
+    }
+
     // ==========================================
     // 1. Text & Stats Counting
     // ==========================================
@@ -198,7 +214,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (btnText) btnText.textContent = "Analyzing...";
 
         try {
-            const resp = await fetch("/api/analyze", {
+            const resp = await apiFetch("/api/analyze", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ text })
@@ -209,7 +225,7 @@ document.addEventListener("DOMContentLoaded", () => {
             renderResults(data);
         } catch (err) {
             console.error(err);
-            showToast("Error connecting to analysis engine");
+            showToast("Backend unreachable. Run 'python run.py' in terminal.");
         } finally {
             analyzeBtn.disabled = false;
             if (btnText) btnText.textContent = "Analyze Text";
@@ -223,21 +239,32 @@ document.addEventListener("DOMContentLoaded", () => {
         typeElem.title = res.sentence_type;
 
         document.getElementById("statLangRatio").textContent = `Hindi: ${res.hindi_percentage.toFixed(1)}% · English: ${res.english_percentage.toFixed(1)}%`;
+        const langBar = document.getElementById("statLangBarHi");
+        if (langBar) langBar.style.width = `${Math.min(100, Math.max(0, res.hindi_percentage + res.english_percentage))}%`;
         
         const sent = res.sentiment;
         document.getElementById("statSentiment").textContent = sent.sentiment;
         document.getElementById("statPolarity").textContent = `Polarity: ${sent.polarity_score > 0 ? '+' : ''}${sent.polarity_score.toFixed(2)}`;
+        const sentMarker = document.getElementById("statSentMarker");
+        if (sentMarker) sentMarker.style.left = `${50 + (sent.polarity_score * 45)}%`;
         
         const ner = res.ner;
         document.getElementById("statEntityCount").textContent = `${ner.entity_count} detected`;
         const entityTypes = Object.keys(ner.labels_summary).join(", ") || "None";
         document.getElementById("statEntityTypes").textContent = entityTypes;
+        const entityBar = document.getElementById("statEntityBar");
+        if (entityBar) {
+            const coverage = res.total_words > 0 ? Math.min(100, (ner.entity_count / res.total_words) * 100) : 0;
+            entityBar.style.width = `${coverage}%`;
+        }
 
         const trans = res.translation;
         const methodElem = document.getElementById("statTransMethod");
         methodElem.textContent = trans.method;
         methodElem.title = trans.method;
         document.getElementById("statTransConf").textContent = `Confidence: ${trans.confidence}%`;
+        const transBar = document.getElementById("statTransBar");
+        if (transBar) transBar.style.width = `${Math.min(100, Math.max(0, trans.confidence))}%`;
 
         // 2. Translation View
         document.getElementById("sourceDisplay").textContent = trans.source_text;
@@ -405,7 +432,7 @@ document.addEventListener("DOMContentLoaded", () => {
     async function loadDataset(name) {
         datasetTableBody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding: 28px; color: var(--text-muted);">Loading dataset from Supabase...</td></tr>`;
         try {
-            const resp = await fetch(`/api/datasets?name=${name}`);
+            const resp = await apiFetch(`/api/datasets?name=${name}`);
             if (!resp.ok) throw new Error("Dataset failed to load");
             const res = await resp.json();
             
