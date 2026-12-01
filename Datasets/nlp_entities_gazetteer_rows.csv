@@ -1,0 +1,169 @@
+id,entity_text,entity_type,description,created_at
+1,raj,PERSON,Person name,2026-10-29 18:50:46.943158+00
+2,anil,PERSON,Person name,2026-10-29 18:50:46.943158+00
+3,kunal,PERSON,Person name,2026-10-29 18:50:46.943158+00
+4,kohli,PERSON,Person name,2026-10-29 18:50:46.943158+00
+5,divya,PERSON,Person name,2026-10-29 18:50:46.943158+00
+6,amit,PERSON,Person name,2026-10-29 18:50:46.943158+00
+7,aditi,PERSON,Person name,2026-10-29 18:50:46.943158+00
+8,virat,PERSON,Person name,2026-10-29 18:50:46.943158+00
+9,kriti,PERSON,Person name,2026-10-29 18:50:46.943158+00
+10,deepak,PERSON,Person name,2026-10-29 18:50:46.943158+00
+11,khushi,PERSON,Person name,2026-10-29 18:50:46.943158+00
+12,sneha,PERSON,Person name,2026-10-29 18:50:46.943158+00
+13,ramesh,PERSON,Person name,2026-10-29 18:50:46.943158+00
+14,rohan,PERSON,Person name,2026-10-29 18:50:46.943158+00
+15,sharma,PERSON,Person name,2026-10-29 18:50:46.943158+00
+16,manish,PERSON,Person name,2026-10-29 18:50:46.943158+00
+17,neha,PERSON,Person name,2026-10-29 18:50:46.943158+00
+18,rahul,PERSON,Person name,2026-10-29 18:50:46.943158+00
+19,aarav,PERSON,Person name,2026-10-29 18:50:46.943158+00
+20,vikram,PERSON,Person name,2026-10-29 18:50:46.943158+00
+21,rajat,PERSON,Person name,2026-10-29 18:50:46.943158+00
+22,gaurav,PERSON,Person name,2026-10-29 18:50:46.943158+00
+23,kavita,PERSON,Person name,2026-10-29 18:50:46.943158+00
+24,ajay,PERSON,Person name,2026-10-29 18:50:46.943158+00
+25,sharma ji,PERSON,Person name,2026-10-29 18:50:46.943158+00
+26,pooja,PERSON,Person name,2026-10-29 18:50:46.943158+00
+27,ananya,PERSON,Person name,2026-10-29 18:50:46.943158+00
+28,siddharth,PERSON,Person name,2026-10-29 18:50:46.943158+00
+29,vijay,PERSON,Person name,2026-10-29 18:50:46.943158+00
+30,virat kohli,PERSON,Person name,2026-10-29 18:50:46.943158+00
+31,harshit,PERSON,Person name,2026-10-29 18:50:46.943158+00
+32,sunil,PERSON,Person name,2026-10-29 18:50:46.943158+00
+33,simran,PERSON,Person name,2026-10-29 18:50:46.943158+00
+34,ayush,PERSON,Person name,2026-10-29 18:50:46.943158+00
+35,tanvi,PERSON,Person name,2026-10-29 18:50:46.943158+00
+36,aryan,PERSON,Person name,2026-10-29 18:50:46.943158+00
+37,natasha,PERSON,Person name,2026-10-29 18:50:46.943158+00
+38,karan,PERSON,Person name,2026-10-29 18:50:46.943158+00
+39,varun,PERSON,Person name,2026-10-29 18:50:46.943158+00
+40,mohit,PERSON,Person name,2026-10-29 18:50:46.943158+00
+41,meera,PERSON,Person name,2026-10-29 18:50:46.943158+00
+42,sachin,PERSON,Person name,2026-10-29 18:50:46.943158+00
+43,rohit,PERSON,Person name,2026-10-29 18:50:46.943158+00
+44,aman,PERSON,Person name,2026-10-29 18:50:46.943158+00
+45,rishi,PERSON,Person name,2026-10-29 18:50:46.943158+00
+46,shreya,PERSON,Person name,2026-10-29 18:50:46.943158+00
+47,riya,PERSON,Person name,2026-10-29 18:50:46.943158+00
+48,ishan,PERSON,Person name,2026-10-29 18:50:46.943158+00
+49,rohit sharma,PERSON,Person name,2026-10-29 18:50:46.943158+00
+50,suresh,PERSON,Person name,2026-10-29 18:50:46.943158+00
+51,priya,PERSON,Person name,2026-10-29 18:50:46.943158+00
+52,bangalore,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+53,narendra modi stadium,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+54,chandigarh highway,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+55,lucknow,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+56,jaipur,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+57,hyderabad,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+58,hauz khas,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+59,noida,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+60,chennai,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+61,bengaluru,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+62,ahmedabad,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+63,connaught place,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+64,gurgaon,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+65,ganga,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+66,manali,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+67,varanasi,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+68,mumbai,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+69,marine drive,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+70,new delhi,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+71,kolkata,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+72,wankhede stadium,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+73,goa,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+74,chandigarh,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+75,cp,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+76,shimla,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+77,pune,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+78,delhi,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+79,gurugram,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+80,india,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+81,sector 62,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+82,indore,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+83,bhopal,LOCATION,Geographical location,2026-10-29 18:50:46.943158+00
+84,reliance,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+85,flipkart,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+86,paytm,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+87,aiims delhi,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+88,infosys,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+89,wipro,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+90,du,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+91,netflix,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+92,aiims,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+93,isro,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+94,amazon,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+95,starbucks,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+96,swiggy,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+97,sbi,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+98,google,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+99,iit delhi,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+100,state bank,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+101,delhi university,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+102,zomato,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+103,hdfc,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+104,pvr,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+105,reliance trends,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+106,iit,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+107,ola,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+108,uber,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+109,mcdonald,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+110,microsoft,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+111,meta,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+112,apple,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+113,tcs,ORGANIZATION,Organization / Brand / Institute,2026-10-29 18:50:46.943158+00
+114,school,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+115,college,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+116,cafe,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+117,airport,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+118,railway station,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+119,hospital,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+120,canteen,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+121,library,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+122,metro station,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+123,office,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+124,gym,FACILITY,Facility / Venue,2026-10-29 18:50:46.943158+00
+125,durga puja,EVENT,Event / Festival,2026-10-29 18:50:46.943158+00
+126,ipl,EVENT,Event / Festival,2026-10-29 18:50:46.943158+00
+127,tech fest,EVENT,Event / Festival,2026-10-29 18:50:46.943158+00
+128,holi,EVENT,Event / Festival,2026-10-29 18:50:46.943158+00
+129,diwali,EVENT,Event / Festival,2026-10-29 18:50:46.943158+00
+130,sale,EVENT,Event / Festival,2026-10-29 18:50:46.943158+00
+131,big billion days,EVENT,Event / Festival,2026-10-29 18:50:46.943158+00
+132,wedding,EVENT,Event / Festival,2026-10-29 18:50:46.943158+00
+133,eid,EVENT,Event / Festival,2026-10-29 18:50:46.943158+00
+185,tejas,PERSON,Primary User persona,2026-10-30 19:41:13.383761+00
+186,preetham,PERSON,Primary User persona,2026-10-30 19:41:13.383761+00
+187,shivani,PERSON,Primary User persona,2026-10-30 19:41:13.383761+00
+188,shagun,PERSON,Primary User persona,2026-10-30 19:41:13.383761+00
+189,parth,PERSON,Primary User persona,2026-10-30 19:41:13.383761+00
+191,kabir,PERSON,Developer and student,2026-10-30 19:41:13.383761+00
+195,arjun,PERSON,Sports player and student,2026-10-30 19:41:13.383761+00
+197,sameer,PERSON,Entrepreneur and student,2026-10-30 19:41:13.383761+00
+198,kartik,PERSON,Tech founder and student,2026-10-30 19:41:13.383761+00
+199,tara,PERSON,AI student,2026-10-30 19:41:13.383761+00
+200,aditya,PERSON,Software engineer,2026-10-30 19:41:13.383761+00
+201,megha,PERSON,Finance student,2026-10-30 19:41:13.383761+00
+205,alok,PERSON,Professional,2026-10-30 19:41:13.383761+00
+206,swati,PERSON,Student and speaker,2026-10-30 19:41:13.383761+00
+213,accenture,ORGANIZATION,Global consulting and technology firm,2026-10-30 19:41:13.383761+00
+214,linkedin,ORGANIZATION,Professional networking platform,2026-10-30 19:41:13.383761+00
+215,iit bombay,ORGANIZATION,Premier engineering institution,2026-10-30 19:41:13.383761+00
+216,bits pilani,ORGANIZATION,Premier private engineering university,2026-10-30 19:41:13.383761+00
+217,dtu,ORGANIZATION,Delhi Technological University,2026-10-30 19:41:13.383761+00
+218,jnu,ORGANIZATION,Jawaharlal Nehru University,2026-10-30 19:41:13.383761+00
+219,zepto,ORGANIZATION,Quick commerce platform,2026-10-30 19:41:13.383761+00
+220,koramangala,LOCATION,Bangalore startup neighborhood,2026-10-30 19:41:13.383761+00
+221,indiranagar,LOCATION,Bangalore cultural and tech hub,2026-10-30 19:41:13.383761+00
+222,bandra bandstand,LOCATION,Famous promenade in Mumbai,2026-10-30 19:41:13.383761+00
+223,amritsar,LOCATION,Historical city in Punjab,2026-10-30 19:41:13.383761+00
+225,agra,LOCATION,Historical city in Uttar Pradesh,2026-10-30 19:41:13.383761+00
+226,apollo hospital,FACILITY,Healthcare and hospital network,2026-10-30 19:41:13.383761+00
+227,gold gym,FACILITY,Fitness and workout centre,2026-10-30 19:41:13.383761+00
+228,eden gardens,FACILITY,Renowned cricket stadium in Kolkata,2026-10-30 19:41:13.383761+00
+229,charbagh station,FACILITY,Main railway station in Lucknow,2026-10-30 19:41:13.383761+00
+230,red fort,FACILITY,Historical fortress in Delhi,2026-10-30 19:41:13.383761+00
+231,taj mahal,FACILITY,World heritage monument in Agra,2026-10-30 19:41:13.383761+00
+232,golden temple,FACILITY,Spiritual shrine in Amritsar,2026-10-30 19:41:13.383761+00
+233,mood indigo,EVENT,IIT Bombay annual cultural festival,2026-10-30 19:41:13.383761+00
+235,octoverse workshop,EVENT,GitHub tech and open-source workshop,2026-10-30 19:41:13.383761+00

@@ -1,0 +1,155 @@
+id,sentence_id,text,sentiment,polarity,sentiment_keywords,created_at
+1,1,Yaar aaj ka lecture bahut boring tha,negative,-0.8,"boring (-0.8), bahut (intensifier)",2026-10-29 18:50:46.015894+00
+2,2,Ye movie sach me bahut acchi thi,positive,0.85,"acchi (+0.7), bahut (intensifier)",2026-10-29 18:50:46.015894+00
+3,3,Main kal college jaunga time par,neutral,0,"kal, time",2026-10-29 18:50:46.015894+00
+4,4,Khana ekdum bekaar aur thanda tha,negative,-0.9,"bekaar (-0.8), thanda (-0.4), ekdum (intensifier)",2026-10-29 18:50:46.015894+00
+5,5,Aaj ka mausam mast aur suhana hai,positive,0.9,"mast (+0.8), suhana (+0.7)",2026-10-29 18:50:46.015894+00
+6,6,Phone ki battery bohot jaldi drain ho rahi hai,negative,-0.6,"drain (-0.5), bohot (intensifier)",2026-10-29 18:50:46.015894+00
+7,7,Bhai tera project presentation kamaal ka tha,positive,0.9,kamaal (+0.9),2026-10-29 18:50:46.015894+00
+8,8,Sir ne assignment deadline extend nahi ki,negative,-0.5,"extend (+0.2), nahi (negator)",2026-10-29 18:50:46.015894+00
+9,9,Rohit ne naya laptop khareeda kal,neutral,0,"naya, laptop",2026-10-29 18:50:46.015894+00
+10,10,Zomato ka delivery agent bahut polite aur fast tha,positive,0.8,"polite (+0.6), fast (+0.4), bahut (intensifier)",2026-10-29 18:50:46.015894+00
+11,11,Traffic itna zyada tha ki dimag kharab ho gaya,negative,-0.85,"kharab (-0.7), zyada (intensifier)",2026-10-29 18:50:46.015894+00
+12,12,Ye nayi series dekh kar maza aa gaya,positive,0.85,maza (+0.8),2026-10-29 18:50:46.015894+00
+13,13,Mujhe is problem ka solution samajh nahi aa raha,negative,-0.5,"solution (+0.3), nahi (negator)",2026-10-29 18:50:46.015894+00
+14,14,Kal exam hai subah 10 baje,neutral,0,"exam, kal",2026-10-29 18:50:46.015894+00
+15,15,Hostel ka wifi bilkul third class chal raha hai,negative,-0.85,"third class (-0.8), bilkul (intensifier)",2026-10-29 18:50:46.015894+00
+16,16,Finally semester exams khatam ho gaye sab badhiya hai,positive,0.8,"badhiya (+0.8), khatam",2026-10-29 18:50:46.015894+00
+17,17,App bar bar crash ho rahi hai bahut irritating hai,negative,-0.8,"crash (-0.6), irritating (-0.7), bahut (intensifier)",2026-10-29 18:50:46.015894+00
+18,18,Dost ne surprise party di dil khush ho gaya,positive,0.9,"surprise (+0.5), khush (+0.8)",2026-10-29 18:50:46.015894+00
+19,19,Hum kal sham ko market jayenge,neutral,0,"market, kal",2026-10-29 18:50:46.015894+00
+20,20,Interview clear ho gaya I am super happy,positive,0.9,"clear (+0.4), super (+0.3), happy (+0.8)",2026-10-29 18:50:46.015894+00
+21,21,Train do ghante late chal rahi hai bahut gussa aa raha hai,negative,-0.85,"late (-0.4), gussa (-0.8), bahut (intensifier)",2026-10-29 18:50:46.015894+00
+22,22,Aaj ki biryani lajawab aur swadisht thi,positive,0.9,"lajawab (+0.9), swadisht (+0.8)",2026-10-29 18:50:46.015894+00
+23,23,Mujhe kal office jana hai 9 baje,neutral,0,"office, kal",2026-10-29 18:50:46.015894+00
+24,24,Ye feature bilkul useless aur faltu hai,negative,-0.9,"useless (-0.8), faltu (-0.8), bilkul (intensifier)",2026-10-29 18:50:46.015894+00
+25,25,Team ne match jeet liya shandar performance tha,positive,0.95,"jeet (+0.7), shandar (+0.9)",2026-10-29 18:50:46.015894+00
+26,26,Mera laptop slow hai kaam karna mushkil ho gaya hai,negative,-0.7,"slow (-0.5), mushkil (-0.6)",2026-10-29 18:50:46.015894+00
+27,27,Service decent hai but price thoda high hai,negative,-0.2,"decent (+0.4), high (-0.3)",2026-10-29 18:50:46.015894+00
+28,28,Coffee bahut strong aur acchi thi,positive,0.75,"acchi (+0.7), strong (+0.3)",2026-10-29 18:50:46.015894+00
+29,29,Notes library table par rakhe hain,neutral,0,"notes, library",2026-10-29 18:50:46.015894+00
+30,30,Bhai ka code ek hi baar me run ho gaya zabardast,positive,0.9,"run (+0.3), zabardast (+0.9)",2026-10-29 18:50:46.015894+00
+31,31,Customer support bilkul help nahi kar raha bakwas service,negative,-0.9,"help (+0.3), nahi (negator), bakwas (-0.9)",2026-10-29 18:50:46.015894+00
+32,32,Room decorate ho gaya bahut sundar lag raha hai,positive,0.85,"sundar (+0.8), bahut (intensifier)",2026-10-29 18:50:46.015894+00
+33,33,Aaj dopehar ko heavy rainfall hua,neutral,0,"heavy, rainfall",2026-10-29 18:50:46.015894+00
+34,34,Paper bahut tough tha lagta hai fail ho jaunga,negative,-0.85,"tough (-0.6), fail (-0.8), bahut (intensifier)",2026-10-29 18:50:46.015894+00
+35,35,Yeh gaana sunkar mann shaant ho jata hai soothing vibes,positive,0.8,"shaant (+0.6), soothing (+0.7), vibes (+0.3)",2026-10-29 18:50:46.015894+00
+36,36,Hotel staff ka behavior rude aur unprofessional tha,negative,-0.85,"rude (-0.7), unprofessional (-0.7)",2026-10-29 18:50:46.015894+00
+37,37,College canteen me naya menu start hua hai,neutral,0,"menu, canteen",2026-10-29 18:50:46.015894+00
+38,38,Bohot dino baad family se milkar accha laga,positive,0.85,"accha (+0.7), bohot (intensifier)",2026-10-29 18:50:46.015894+00
+39,39,Salary deduct ho gayi bina reason ke bahut bura laga,negative,-0.85,"deduct (-0.3), bura (-0.8), bahut (intensifier)",2026-10-29 18:50:46.015894+00
+40,40,Presentation smooth chali and client satisfied tha,positive,0.85,"smooth (+0.6), satisfied (+0.7)",2026-10-29 18:50:46.015894+00
+41,41,Metro me ticket line bohot lambi thi time waste hua,negative,-0.75,"lambi (-0.3), waste (-0.7)",2026-10-29 18:50:46.015894+00
+42,42,Meeting cancel ho gayi ab chill karenge,positive,0.6,"cancel, chill (+0.7)",2026-10-29 18:50:46.015894+00
+43,43,Bus ka fare increase ho gaya,neutral,-0.1,"fare, increase",2026-10-29 18:50:46.015894+00
+44,44,Trip pe bahut maza aaya memories hamesha yaad rahengi,positive,0.9,"maza (+0.8), yaad (+0.4)",2026-10-29 18:50:46.015894+00
+45,45,Delivery package damaged deliver hua scam hai,negative,-0.9,"damaged (-0.7), scam (-0.9)",2026-10-29 18:50:46.015894+00
+46,46,Gym workout ke baad fresh feel ho raha hai energetic,positive,0.85,"fresh (+0.7), energetic (+0.8)",2026-10-29 18:50:46.015894+00
+47,47,Attendance short ho gayi admit card nahi milega,negative,-0.8,"short (-0.4), nahi (negator)",2026-10-29 18:50:46.015894+00
+48,48,Diwali celebration bahut grand aur colourful tha,positive,0.9,"grand (+0.7), colourful (+0.6), bahut (intensifier)",2026-10-29 18:50:46.015894+00
+49,49,Car ka tyre puncture ho gaya beech raste me,negative,-0.7,puncture (-0.6),2026-10-29 18:50:46.015894+00
+50,50,Sabhi students class attend kar rahe hain,neutral,0,"students, class",2026-10-29 18:50:46.015894+00
+155,51,Tejas ka presentation sach me kamaal aur shandar tha,positive,0.9,"kamaal (+0.9), shandar (+0.9)",2026-10-30 19:41:13.383761+00
+156,52,Tejas ka laptop bahut slow hai aur heat ho raha hai,negative,-0.75,"slow (-0.55), bahut (intensifier)",2026-10-30 19:41:13.383761+00
+157,53,Tejas ne kal college library me book return ki,neutral,0,"college, library, kal",2026-10-30 19:41:13.383761+00
+158,54,Tejas ne project code itna mast likha ki sab khush ho gaye,positive,0.88,"mast (+0.85), khush (+0.85), itna (intensifier)",2026-10-30 19:41:13.383761+00
+159,55,Tejas ko exam ka syllabus bilkul samajh nahi aa raha,negative,-0.7,"samajh, bilkul (intensifier), nahi (negator)",2026-10-30 19:41:13.383761+00
+160,56,Preetham bhai ne coding contest me zabardast rank nikali,positive,0.92,zabardast (+0.9),2026-10-30 19:41:13.383761+00
+161,57,Preetham ki bike puncture ho gayi raste me,negative,-0.65,puncture (-0.6),2026-10-30 19:41:13.383761+00
+162,58,Preetham kal subah train se Bangalore jayega,neutral,0,"kal, subah, train",2026-10-30 19:41:13.383761+00
+163,59,Preetham ka naya phone super fast aur smooth hai,positive,0.85,"fast (+0.5), smooth (+0.7), super (intensifier)",2026-10-30 19:41:13.383761+00
+164,60,Preetham food delivery se bilkul satisfied nahi tha,negative,-0.7,"satisfied (+0.8), bilkul (intensifier), nahi (negator)",2026-10-30 19:41:13.383761+00
+165,61,Shivani ka research paper presentation bahut badhiya raha,positive,0.88,"badhiya (+0.85), bahut (intensifier)",2026-10-30 19:41:13.383761+00
+166,62,Shivani ko assignment submission me bahut dikkat aa rahi hai,negative,-0.6,"dikkat (-0.6), bahut (intensifier)",2026-10-30 19:41:13.383761+00
+167,63,Shivani kal dopahar me lab session me attend karegi,neutral,0,"kal, dopahar, lab",2026-10-30 19:41:13.383761+00
+168,64,Shivani ne jo notes share kiye wo ekdum lajawab the,positive,0.9,"lajawab (+0.9), ekdum (intensifier)",2026-10-30 19:41:13.383761+00
+169,65,Shivani ka wifi connection bahut kharab chal raha hai,negative,-0.8,"kharab (-0.8), bahut (intensifier)",2026-10-30 19:41:13.383761+00
+170,66,Shagun ka interview result super positive aaya offer letter mil gaya,positive,0.92,"positive (+0.8), super (intensifier)",2026-10-30 19:41:13.383761+00
+171,67,Shagun aaj migraine ki wajah se bahut pareshan thi,negative,-0.85,"pareshan (-0.8), bahut (intensifier)",2026-10-30 19:41:13.383761+00
+172,68,Shagun ne kal market se stationery khareedi,neutral,0,"kal, market",2026-10-30 19:41:13.383761+00
+173,69,Shagun ne jo biryani order ki wo bohot swadisht aur fresh thi,positive,0.88,"swadisht (+0.85), fresh (+0.75), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+174,70,Shagun ka flight do ghante delay ho gaya mood off ho gaya,negative,-0.75,"delay (-0.55), off (-0.5)",2026-10-30 19:41:13.383761+00
+175,71,Parth ne cricket match me faadu performance diya,positive,0.92,faadu (+0.9),2026-10-30 19:41:13.383761+00
+176,72,Parth ka mobile screen gir kar toot gaya bohot gussa aaya,negative,-0.9,"gussa (-0.85), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+177,73,Parth kal subah gym routine follow karega,neutral,0,"kal, subah, gym",2026-10-30 19:41:13.383761+00
+178,74,Parth ka hackathon project idea ekdum gazab aur unique tha,positive,0.9,"gazab (+0.85), ekdum (intensifier)",2026-10-30 19:41:13.383761+00
+179,75,Parth ko online class bohot bekaar aur boring lagi,negative,-0.88,"bekaar (-0.85), boring (-0.8), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+180,76,Tejas aur Preetham ka team project presentation lajawab tha,positive,0.9,lajawab (+0.9),2026-10-30 19:41:13.383761+00
+181,77,Shivani aur Shagun ne assignment time pe submit kar diya sukoon mila,positive,0.85,sukoon (+0.8),2026-10-30 19:41:13.383761+00
+182,78,Parth aur Tejas traffic me phas gaye time waste hua,negative,-0.75,waste (-0.75),2026-10-30 19:41:13.383761+00
+183,79,Preetham aur Shivani kal subah 10 baje college aayenge,neutral,0,"kal, subah",2026-10-30 19:41:13.383761+00
+184,80,Shagun aur Parth ko canteen ka khana bilkul accha nahi laga,negative,-0.85,"accha (+0.75), bilkul (intensifier), nahi (negator)",2026-10-30 19:41:13.383761+00
+185,81,Ye nayi coffee shop ki chai ekdum badiya aur soothing hai,positive,0.85,"badiya (+0.85), soothing (+0.75), ekdum (intensifier)",2026-10-30 19:41:13.383761+00
+186,82,Service ekdum third class aur slow thi staff bohot rude tha,negative,-0.95,"third class (-0.9), slow (-0.55), rude (-0.85), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+187,83,Sir ne extra class cancel kar di sab dost khush ho gaye,positive,0.85,khush (+0.85),2026-10-30 19:41:13.383761+00
+188,84,Interview clear nahi hua aur rejection mail aa gaya dukh hua,negative,-0.88,"dukh (-0.8), nahi (negator)",2026-10-30 19:41:13.383761+00
+189,85,Kal semester ka result aayega portal pe,neutral,0,"kal, portal",2026-10-30 19:41:13.383761+00
+190,86,Mera naya mechanical keyboard bohot smooth aur satisfying hai,positive,0.88,"smooth (+0.7), satisfying (+0.8), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+191,87,Customer care walon ne scam kiya refund process nahi kiya,negative,-0.92,"scam (-0.9), nahi (negator)",2026-10-30 19:41:13.383761+00
+192,88,Barish ke baad mausam ekdum shandar aur fresh ho gaya,positive,0.88,"shandar (+0.9), fresh (+0.75), ekdum (intensifier)",2026-10-30 19:41:13.383761+00
+193,89,Train chaar ghante late chal rahi hai dimag kharab ho gaya,negative,-0.88,"late (-0.5), kharab (-0.8)",2026-10-30 19:41:13.383761+00
+194,90,Agle hafte mid-term exams schedule kiye gaye hain,neutral,0,"exams, schedule",2026-10-30 19:41:13.383761+00
+195,91,Meri code deployment pehle attempt me successfully pass ho gayi,positive,0.85,"pass (+0.7), successfully (+0.8)",2026-10-30 19:41:13.383761+00
+196,92,Hotel ka room bohot ganda aur smelly tha service bekaar thi,negative,-0.9,"ganda (-0.75), bekaar (-0.85), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+197,93,Dost ke sath lonavala road trip pe bohot maza aaya,positive,0.9,"maza (+0.85), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+198,94,Phone update hone ke baad lag kar raha hai battery jaldi drain ho rahi hai,negative,-0.75,"drain (-0.6), lag (-0.6)",2026-10-30 19:41:13.383761+00
+199,95,Library me kal subah 9 se shaam 5 tak padhai karenge,neutral,0,"kal, subah, shaam",2026-10-30 19:41:13.383761+00
+200,96,"Ye web application bohot clean, responsive aur fast hai",positive,0.85,"clean (+0.6), fast (+0.5), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+201,97,Assignment me zero marks mile professor ne bina dekhe fail kar diya,negative,-0.92,"fail (-0.85), bina (-0.6)",2026-10-30 19:41:13.383761+00
+202,98,Family ke sath dinner enjoy kiya khana bohot swadisht tha,positive,0.88,"enjoy (+0.8), swadisht (+0.85), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+203,99,Electricity chali gayi aur inverter bhi discharge ho gaya,negative,-0.75,discharge (-0.5),2026-10-30 19:41:13.383761+00
+204,100,Meeting kal subah 10 baje reschedule hui hai,neutral,0,"kal, subah, meeting",2026-10-30 19:41:13.383761+00
+205,101,Rohan ka code review bohot detailed aur helpful tha maza aa gaya,positive,0.88,"helpful (+0.75), maza (+0.85), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+206,102,Rohan ka presentation crash ho gaya sab log hasne lage bohot embarrassment hui,negative,-0.9,"embarrassment (-0.85), crash (-0.7)",2026-10-30 19:41:13.383761+00
+207,103,Rohan kal subah 10 baje bank branch me document verify karega,neutral,0,"kal, subah, bank",2026-10-30 19:41:13.383761+00
+208,104,Ananya ne UI design itna sundar banaya ki client flat ho gaya,positive,0.92,"sundar (+0.85), flat (+0.8), itna (intensifier)",2026-10-30 19:41:13.383761+00
+209,105,Ananya ka graphic tablet disconnect ho gaya aur saari drawing corrupt ho gayi,negative,-0.85,"corrupt (-0.85), disconnect (-0.6)",2026-10-30 19:41:13.383761+00
+210,106,Ananya kal morning me train se Jaipur ke liye niklegi,neutral,0,"kal, morning, train",2026-10-30 19:41:13.383761+00
+211,107,Kabir ne hackathon me first prize jeeta bohot garv feel ho raha hai,positive,0.92,"garv (+0.9), prize (+0.8)",2026-10-30 19:41:13.383761+00
+212,108,Kabir ki flight chaar ghante delay ho gayi airport pe bohot gussa aaya,negative,-0.88,"delay (-0.5), gussa (-0.85), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+213,109,Kabir kal evening me gym me leg workout karega,neutral,0,"kal, evening, gym",2026-10-30 19:41:13.383761+00
+214,110,Priya ne jo cakes bake kiye the wo ekdum lajawab aur fresh the,positive,0.9,"lajawab (+0.9), fresh (+0.75), ekdum (intensifier)",2026-10-30 19:41:13.383761+00
+215,111,Priya ka phone display toot gaya repair cost bohot mehenga hai,negative,-0.8,"mehenga (-0.7), toot (-0.6)",2026-10-30 19:41:13.383761+00
+216,112,Priya ne library card renewal ke liye application submit kiya,neutral,0,"library, renewal, application",2026-10-30 19:41:13.383761+00
+217,113,Vikram ko campus placement me highest package offer hua congratulations,positive,0.95,"highest (+0.8), congratulations (+0.9)",2026-10-30 19:41:13.383761+00
+218,114,Vikram ka online transaction fail ho gaya aur paise deduct ho gaye tension ho gayi,negative,-0.85,"fail (-0.8), tension (-0.8)",2026-10-30 19:41:13.383761+00
+219,115,Vikram kal dopahar me grocery shop se ration khareedega,neutral,0,"kal, dopahar, grocery",2026-10-30 19:41:13.383761+00
+220,116,Tanvi ka speech itna inspiring aur powerful tha ki sabne khade hoke clap kiya,positive,0.93,"inspiring (+0.9), powerful (+0.85)",2026-10-30 19:41:13.383761+00
+221,117,Tanvi ko project team me bilkul support nahi mil raha bohot stressed hai,negative,-0.88,"support (+0.7), bilkul (intensifier), nahi (negator), stressed (-0.85)",2026-10-30 19:41:13.383761+00
+222,118,Tanvi kal subah 9 baje office login karegi,neutral,0,"kal, subah, office",2026-10-30 19:41:13.383761+00
+223,119,Arjun ne last ball pe six maar ke match jeetaya kya zabardast moment tha,positive,0.95,"zabardast (+0.9), jeetaya (+0.85)",2026-10-30 19:41:13.383761+00
+224,120,Arjun ki bike chori ho gayi police station me complain likhwani padi,negative,-0.92,"chori (-0.9), complain (-0.6)",2026-10-30 19:41:13.383761+00
+225,121,Arjun kal subah cricket net practice me balling karega,neutral,0,"kal, subah, practice",2026-10-30 19:41:13.383761+00
+226,122,Divya ne machine learning model ki accuracy 98 percent reach kar li super result,positive,0.9,"accuracy (+0.7), super (+0.85)",2026-10-30 19:41:13.383761+00
+227,123,Divya ko hostel mess ka khana bilkul bekaar aur tasteless laga,negative,-0.88,"bekaar (-0.85), tasteless (-0.8), bilkul (intensifier)",2026-10-30 19:41:13.383761+00
+228,124,Divya kal dopahar me notes print karwane photocopy shop jayegi,neutral,0,"kal, dopahar, print",2026-10-30 19:41:13.383761+00
+229,125,Sameer ka startup pehle hi month me profitable ho gaya kamaal ho gaya bhai,positive,0.94,"profitable (+0.85), kamaal (+0.9)",2026-10-30 19:41:13.383761+00
+230,126,Sameer ka bag metro me choot gaya important documents the usme,negative,-0.85,"choot (-0.7), important",2026-10-30 19:41:13.383761+00
+231,127,Sameer kal shaam ko dost se chai pe milega,neutral,0,"kal, shaam, chai",2026-10-30 19:41:13.383761+00
+232,128,Neha ne Google interview round clear kiya dream job offer aa gaya,positive,0.95,"dream (+0.85), clear (+0.8)",2026-10-30 19:41:13.383761+00
+233,129,Neha ka wifi barish ki wajah se completely band ho gaya meeting miss ho gayi,negative,-0.88,"band (-0.7), miss (-0.65)",2026-10-30 19:41:13.383761+00
+234,130,Neha kal morning me laundry pick karne jayegi,neutral,0,"kal, morning, laundry",2026-10-30 19:41:13.383761+00
+235,131,Rohit ka new YouTube video viral ho gaya 1 million views cross,positive,0.92,"viral (+0.85), cross (+0.6)",2026-10-30 19:41:13.383761+00
+236,132,Rohit ka laptop fan bohot loud sound kar raha hai heating issue aa gaya,negative,-0.75,"issue (-0.6), heating (-0.5), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+237,133,Rohit kal subah 8 baje train se Kanpur jayega,neutral,0,"kal, subah, train",2026-10-30 19:41:13.383761+00
+238,134,Sanya ne classical dance competition me first prize score kiya shandar,positive,0.92,"shandar (+0.9), prize (+0.8)",2026-10-30 19:41:13.383761+00
+239,135,Sanya ka parcel delivery boy ne galat address pe deliver kar diya customer care bekaar hai,negative,-0.85,"galat (-0.7), bekaar (-0.85)",2026-10-30 19:41:13.383761+00
+240,136,Sanya kal afternoon me dentist ke paas appointment attend karegi,neutral,0,"kal, afternoon, appointment",2026-10-30 19:41:13.383761+00
+241,137,Ayush aur Sneha ka research paper international conference me accept ho gaya bohot badhiya,positive,0.9,"accept (+0.75), badhiya (+0.85), bohot (intensifier)",2026-10-30 19:41:13.383761+00
+242,138,Sneha ka health kharab ho gaya viral fever ki wajah se bed rest recommend kiya hai,negative,-0.8,"kharab (-0.8), viral (-0.5)",2026-10-30 19:41:13.383761+00
+243,139,Ayush kal evening me football tournament ka schedule dekhega,neutral,0,"kal, evening, schedule",2026-10-30 19:41:13.383761+00
+244,140,Kartik ne new electric car khareedi driving experience ekdum futuristic aur silent hai,positive,0.9,"futuristic (+0.85), silent (+0.6), ekdum (intensifier)",2026-10-30 19:41:13.383761+00
+245,141,Tara ko assignment me zero marks mile professor sunne ko taiyaar nahi hai,negative,-0.9,"zero (-0.85), nahi (negator)",2026-10-30 19:41:13.383761+00
+246,142,Kartik kal morning me office parking me car park karega,neutral,0,"kal, morning, parking",2026-10-30 19:41:13.383761+00
+247,143,Aditya ne marathon 40 minutes me complete ki personal best timing achieve kiya,positive,0.92,"achieve (+0.8), best (+0.85)",2026-10-30 19:41:13.383761+00
+248,144,Megha ka online order cancel ho gaya refund aane me 7 din lagenge bohot annoying hai,negative,-0.8,"annoying (-0.8), cancel (-0.6)",2026-10-30 19:41:13.383761+00
+249,145,Aditya kal dopahar me bank account statement download karega,neutral,0,"kal, dopahar, statement",2026-10-30 19:41:13.383761+00
+250,146,Simran ka poetry recitation bohot touch aur heart-warming tha sab emotional ho gaye,positive,0.9,"heart-warming (+0.88), emotional (+0.6)",2026-10-30 19:41:13.383761+00
+251,147,Varun ka mobile network tower down ho gaya call bar bar drop ho rahi hai,negative,-0.82,"down (-0.7), drop (-0.6)",2026-10-30 19:41:13.383761+00
+252,148,Simran kal subah college canteen me breakfast karegi,neutral,0,"kal, subah, breakfast",2026-10-30 19:41:13.383761+00
+253,149,Karan aur Deepak ne hackathon me best innovation award jeeta dil khush ho gaya,positive,0.93,"khush (+0.85), award (+0.85), best (+0.85)",2026-10-30 19:41:13.383761+00
+254,150,Deepak ka luggage flight transfer me miss ho gaya airline service third class hai,negative,-0.92,"third class (-0.9), miss (-0.7)",2026-10-30 19:41:13.383761+00
+255,151,Karan kal shaam ko hotel reception pe check in karega,neutral,0,"kal, shaam, check in",2026-10-30 19:41:13.383761+00
+256,152,Alok ka promotion approve ho gaya team members ne treat maangi,positive,0.88,"approve (+0.75), promotion (+0.8)",2026-10-30 19:41:13.383761+00
+257,153,Swati ka AC repair hone ke baad bhi thandak nahi de raha bohot garmi hai,negative,-0.8,"nahi (negator), garmi (-0.6)",2026-10-30 19:41:13.383761+00
+258,154,Alok kal subah 11 baje office desk pe file arrange karega,neutral,0,"kal, subah, office",2026-10-30 19:41:13.383761+00

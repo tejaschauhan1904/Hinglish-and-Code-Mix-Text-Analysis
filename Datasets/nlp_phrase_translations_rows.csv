@@ -1,0 +1,56 @@
+id,phrase,translation,phrase_length,priority,created_at
+1,kal college jaana hai,have to go to college tomorrow,4,55,2026-10-29 18:50:46.943158+00
+2,college jaana hai,have to go to college,3,54,2026-10-29 18:50:46.943158+00
+3,office jaana hai,have to go to office,3,53,2026-10-29 18:50:46.943158+00
+4,jaana hai,have to go,2,52,2026-10-29 18:50:46.943158+00
+5,aana hai,have to come,2,51,2026-10-29 18:50:46.943158+00
+6,padhna hai,have to study,2,50,2026-10-29 18:50:46.943158+00
+7,karna hai,have to do,2,49,2026-10-29 18:50:46.943158+00
+8,khana hai,want to eat,2,48,2026-10-29 18:50:46.943158+00
+9,kar raha hoon,am doing,3,47,2026-10-29 18:50:46.943158+00
+10,kar rahi hoon,am doing,3,46,2026-10-29 18:50:46.943158+00
+11,kar rahe hain,are doing,3,45,2026-10-29 18:50:46.943158+00
+12,kar rahe ho,are doing,3,44,2026-10-29 18:50:46.943158+00
+13,ho gaya hai,has happened,3,43,2026-10-29 18:50:46.943158+00
+14,ho gaya,is done,2,42,2026-10-29 18:50:46.943158+00
+15,ho gayi hai,has happened,3,41,2026-10-29 18:50:46.943158+00
+16,ho gayi,is done,2,40,2026-10-29 18:50:46.943158+00
+17,theek ho jayega,will be fine,3,39,2026-10-29 18:50:46.943158+00
+18,theek ho jayegi,will be fine,3,38,2026-10-29 18:50:46.943158+00
+19,theek hai,is fine,2,37,2026-10-29 18:50:46.943158+00
+20,kya haal hai,how are you,3,36,2026-10-29 18:50:46.943158+00
+21,kya chal raha hai,what is going on,4,35,2026-10-29 18:50:46.943158+00
+22,tension mat lo,don't worry,3,34,2026-10-29 18:50:46.943158+00
+23,samajh nahi aa raha,cannot understand,4,33,2026-10-29 18:50:46.943158+00
+24,samajh nahi aayi,did not understand,3,32,2026-10-29 18:50:46.943158+00
+25,samajh nahi aaya,did not understand,3,31,2026-10-29 18:50:46.943158+00
+26,maza aa gaya,had great fun,3,30,2026-10-29 18:50:46.943158+00
+27,dil khush ho gaya,felt very happy,4,29,2026-10-29 18:50:46.943158+00
+28,help karo,please help,2,28,2026-10-29 18:50:46.943158+00
+29,call back karna,call back,3,27,2026-10-29 18:50:46.943158+00
+30,thodi der me,in a little while,3,26,2026-10-29 18:50:46.943158+00
+31,bina reason ke,without any reason,3,25,2026-10-29 18:50:46.943158+00
+32,shor mat machao,do not make noise,3,24,2026-10-29 18:50:46.943158+00
+33,chup raho,keep quiet,2,23,2026-10-29 18:50:46.943158+00
+34,dava leni padegi,will have to take medicine,3,22,2026-10-29 18:50:46.943158+00
+35,offer letter aa gaya,offer letter has arrived,4,21,2026-10-29 18:50:46.943158+00
+36,light chali gayi,power went out,3,20,2026-10-29 18:50:46.943158+00
+37,generator on karo,turn on the generator,3,19,2026-10-29 18:50:46.943158+00
+38,kaun jeeta,who won,2,18,2026-10-29 18:50:46.943158+00
+39,bahut acchi thi,was very good,3,17,2026-10-29 18:50:46.943158+00
+40,bahut accha tha,was very good,3,16,2026-10-29 18:50:46.943158+00
+41,bahut accha lagta hai,feels very nice,4,15,2026-10-29 18:50:46.943158+00
+42,bahut boring tha,was very boring,3,14,2026-10-29 18:50:46.943158+00
+43,bahut boring thi,was very boring,3,13,2026-10-29 18:50:46.943158+00
+44,aaj ka lecture,today's lecture,3,12,2026-10-29 18:50:46.943158+00
+45,aaj ki class,today's class,3,11,2026-10-29 18:50:46.943158+00
+46,bhook lag rahi hai,feeling hungry,4,10,2026-10-29 18:50:46.943158+00
+47,raste me hoon,on the way,3,9,2026-10-29 18:50:46.943158+00
+48,chalo chalte hain,let's go,3,8,2026-10-29 18:50:46.943158+00
+49,time waste hua,time was wasted,3,7,2026-10-29 18:50:46.943158+00
+50,late chal rahi hai,is running late,4,6,2026-10-29 18:50:46.943158+00
+51,traffic me phasa hua hoon,am stuck in traffic,5,5,2026-10-29 18:50:46.943158+00
+52,soch raha hoon,am thinking,3,4,2026-10-29 18:50:46.943158+00
+53,kahan se start karu,where should I start,4,3,2026-10-29 18:50:46.943158+00
+54,aaram karna chahta hoon,want to take some rest,4,2,2026-10-29 18:50:46.943158+00
+55,free hoke,when you get free,2,1,2026-10-29 18:50:46.943158+00

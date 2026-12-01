@@ -1,0 +1,91 @@
+id,text,label,category,created_at
+1,Mujhe kal college jaana hai,hinglish,academic,2026-10-29 18:50:46.015894+00
+2,Yaar ye movie bahut acchi thi,hinglish,entertainment,2026-10-29 18:50:46.015894+00
+3,I have exam kal,hinglish,academic,2026-10-29 18:50:46.015894+00
+4,Mera laptop slow hai,hinglish,tech,2026-10-29 18:50:46.015894+00
+5,Please mujhe help karo,hinglish,general,2026-10-29 18:50:46.015894+00
+6,Main assignment complete kar raha hoon,hinglish,academic,2026-10-29 18:50:46.015894+00
+7,Today class bahut boring thi,hinglish,academic,2026-10-29 18:50:46.015894+00
+8,Bro can you send notes,hinglish,academic,2026-10-29 18:50:46.015894+00
+9,Rahul kal Delhi office jayega,hinglish,daily_life,2026-10-29 18:50:46.015894+00
+10,Yaar aaj ka lecture bahut boring tha,hinglish,academic,2026-10-29 18:50:46.015894+00
+11,Priya aur Amit Mumbai gaye the vacation pe,hinglish,travel,2026-10-29 18:50:46.015894+00
+12,Zomato se pizza order kar do,hinglish,food,2026-10-29 18:50:46.015894+00
+13,Wifi connect nahi ho raha internet slow hai,hinglish,tech,2026-10-29 18:50:46.015894+00
+14,Mera code ek hi baar me run ho gaya zabardast,hinglish,tech,2026-10-29 18:50:46.015894+00
+15,Kal subah 9 baje meeting hai TCS ke office me,hinglish,workplace,2026-10-29 18:50:46.015894+00
+16,Sab theek ho jayega tension mat lo,hinglish,supportive,2026-10-29 18:50:46.015894+00
+17,Train do ghante late chal rahi hai,hinglish,travel,2026-10-29 18:50:46.015894+00
+18,Interview clear ho gaya offer letter aa gaya,hinglish,career,2026-10-29 18:50:46.015894+00
+19,Aaj mausam bahut accha aur suhana hai,hinglish,weather,2026-10-29 18:50:46.015894+00
+20,Finally semester exams khatam ho gaye sab badhiya hai,hinglish,academic,2026-10-29 18:50:46.015894+00
+91,Tejas kal college me research project submit karega,hinglish,academic,2026-10-30 19:41:13.383761+00
+92,Preetham aur Shivani kal Bangalore hackathon jayenge,hinglish,tech,2026-10-30 19:41:13.383761+00
+93,Shagun ne kal TCS interview qualify kar liya,hinglish,career,2026-10-30 19:41:13.383761+00
+94,Parth kal Wankhede Stadium me cricket match dekhega,hinglish,entertainment,2026-10-30 19:41:13.383761+00
+95,Tejas aur Parth kal Connaught Place me chai peene milenge,hinglish,daily_life,2026-10-30 19:41:13.383761+00
+96,Shivani aur Shagun ne assignment complete kar liya hai,hinglish,academic,2026-10-30 19:41:13.383761+00
+97,Preetham ka naya phone super fast aur smooth hai,hinglish,tech,2026-10-30 19:41:13.383761+00
+98,Tejas ne Google Summer of Code application submit kiya,hinglish,career,2026-10-30 19:41:13.383761+00
+99,Kal subah 9 baje meeting hai team ke sath,hinglish,workplace,2026-10-30 19:41:13.383761+00
+100,Mera code bina kisi bug ke run ho gaya zabardast,hinglish,tech,2026-10-30 19:41:13.383761+00
+101,Khana bohot tasty tha sab dost khush ho gaye,hinglish,food,2026-10-30 19:41:13.383761+00
+102,Train chaar ghante late chal rahi hai raste me,hinglish,travel,2026-10-30 19:41:13.383761+00
+103,Kal shaam 5 baje coffee shop me milte hain,hinglish,daily_life,2026-10-30 19:41:13.383761+00
+104,Agle Monday ko semester exams start hone wale hain,hinglish,academic,2026-10-30 19:41:13.383761+00
+105,Wifi disconnect ho gaya dobara restart karo router,hinglish,tech,2026-10-30 19:41:13.383761+00
+106,Shivani ne jo notes share kiye the wo ekdum perfect the,hinglish,college,2026-10-30 19:41:13.383761+00
+107,Interview clear ho gaya finally offer letter aa gaya,hinglish,career,2026-10-30 19:41:13.383761+00
+108,Aaj ka mausam bohot accha aur thanda hai,hinglish,weather,2026-10-30 19:41:13.383761+00
+109,Tension mat lo bhai exam me sab theek ho jayega,hinglish,supportive,2026-10-30 19:41:13.383761+00
+110,"Tejas, Preetham, Shivani, Shagun aur Parth kal project discuss karenge",hinglish,academic,2026-10-30 19:41:13.383761+00
+111,Rohan kal office project submit karega manager ko,hinglish,workplace,2026-10-30 19:41:13.383761+00
+112,Ananya ne online store se naya laptop stand mangwaya,hinglish,shopping,2026-10-30 19:41:13.383761+00
+113,Kabir aur Priya kal sham ko cafe me coffee piyenge,hinglish,casual,2026-10-30 19:41:13.383761+00
+114,Vikram kal subah train se Pune jayega meeting attend karne,hinglish,travel,2026-10-30 19:41:13.383761+00
+115,Tanvi ka code compilation successfully pass ho gaya bina kisi error ke,hinglish,tech,2026-10-30 19:41:13.383761+00
+116,Arjun ne college football tournament me goal score kiya,hinglish,sports,2026-10-30 19:41:13.383761+00
+117,Divya ne library se machine learning ki nayi textbook borrow ki,hinglish,academic,2026-10-30 19:41:13.383761+00
+118,Sameer kal subah Gurgaon metro station pe train pakdega,hinglish,travel,2026-10-30 19:41:13.383761+00
+119,Neha ka internet connection reconnect ho gaya call continue karo,hinglish,tech,2026-10-30 19:41:13.383761+00
+120,Rohit kal cricket practice me bat test karega,hinglish,sports,2026-10-30 19:41:13.383761+00
+121,Sanya ne classical dance workshop me admission liya,hinglish,creative,2026-10-30 19:41:13.383761+00
+122,Kartik ne new electric car ki delivery li kal subah,hinglish,automotive,2026-10-30 19:41:13.383761+00
+123,Tara ne assignment complete karke portal pe upload kar diya,hinglish,academic,2026-10-30 19:41:13.383761+00
+124,Aditya kal bank branch jakar cheque book apply karega,hinglish,finance,2026-10-30 19:41:13.383761+00
+125,Megha ne hostel room me green tea banayi raat ko,hinglish,daily_life,2026-10-30 19:41:13.383761+00
+126,Simran kal Golden Temple me darshan karegi family ke sath,hinglish,travel,2026-10-30 19:41:13.383761+00
+127,Varun ne weekend pe new Marvel movie dekhi theater me,hinglish,entertainment,2026-10-30 19:41:13.383761+00
+128,Karan aur Deepak kal shaam ko Marine Drive pe walk karenge,hinglish,casual,2026-10-30 19:41:13.383761+00
+129,Alok kal Vande Bharat train se Varanasi travel karega,hinglish,travel,2026-10-30 19:41:13.383761+00
+130,Swati ne historical monuments ke baare me presentation diya,hinglish,academic,2026-10-30 19:41:13.383761+00
+131,Anjali ne developer community me open source contribution kiya,hinglish,tech,2026-10-30 19:41:13.383761+00
+132,Yash ne Zomato se spicy pizza order kiya dosto ke liye,hinglish,food,2026-10-30 19:41:13.383761+00
+133,Tushar ne LinkedIn pe career milestone share kiya bohot likes aaye,hinglish,career,2026-10-30 19:41:13.383761+00
+134,Kritika kal morning me new gym membership activate karegi,hinglish,fitness,2026-10-30 19:41:13.383761+00
+135,Abhishek ne travel itinerary finalize kar li Goa trip ke liye,hinglish,travel,2026-10-30 19:41:13.383761+00
+136,Mansi ne college debate competition me first place win kiya,hinglish,academic,2026-10-30 19:41:13.383761+00
+137,Payal ne eco-friendly scooter test drive kiya neighborhood me,hinglish,automotive,2026-10-30 19:41:13.383761+00
+138,Isha ne team dinner organize kiya weekend celebration ke liye,hinglish,casual,2026-10-30 19:41:13.383761+00
+139,Harshit ne hackathon me live demo successfully execute kiya,hinglish,tech,2026-10-30 19:41:13.383761+00
+140,Gaurav kal early morning flight se Mumbai dispatch hoga,hinglish,travel,2026-10-30 19:41:13.383761+00
+141,Meera ne organic vegetable market se shopping ki,hinglish,shopping,2026-10-30 19:41:13.383761+00
+142,Ayush ne badminton tournament me runner up trophy jeeti,hinglish,sports,2026-10-30 19:41:13.383761+00
+143,Sneha ne machine learning algorithms ka comparative analysis kiya,hinglish,academic,2026-10-30 19:41:13.383761+00
+144,Manav ne smart watch connect ki mobile app se,hinglish,tech,2026-10-30 19:41:13.383761+00
+145,Natasha kal corporate orientation me HR policies samjhegi,hinglish,workplace,2026-10-30 19:41:13.383761+00
+146,Rishi ne cloud migration architecture document prepare kiya,hinglish,tech,2026-10-30 19:41:13.383761+00
+147,Kavita ne family ke sath Sunday brunch enjoy kiya buffet me,hinglish,food,2026-10-30 19:41:13.383761+00
+148,Kunal ne car insurance renew karwaya online portal se,hinglish,finance,2026-10-30 19:41:13.383761+00
+149,Aman kal subah highway pe road trip drive karega dosto ke sath,hinglish,travel,2026-10-30 19:41:13.383761+00
+150,Pooja ne railway reservation counter se tatkal ticket book kiya,hinglish,travel,2026-10-30 19:41:13.383761+00
+151,Siddharth ne annual budget presentation board meeting me deliver kiya,hinglish,workplace,2026-10-30 19:41:13.383761+00
+152,Deepak ne wireless earphone repair karne service center visit kiya,hinglish,tech,2026-10-30 19:41:13.383761+00
+153,Aarav ne new restaurant me butter chicken try kiya taste zabardast tha,hinglish,food,2026-10-30 19:41:13.383761+00
+154,Kriti ne yoga workshop attend karke meditation tips seekhi,hinglish,wellness,2026-10-30 19:41:13.383761+00
+155,Anil ne camera lens order kiya wildlife photography ke liye,hinglish,shopping,2026-10-30 19:41:13.383761+00
+156,Bhopal me kal national conference organize hogi technology pe,hinglish,academic,2026-10-30 19:41:13.383761+00
+157,Chandigarh me mausam thanda hai evening walk bohot pleasant lagi,hinglish,weather,2026-10-30 19:41:13.383761+00
+158,Rohan aur Kabir kal subah hackathon project final submit karenge,hinglish,tech,2026-10-30 19:41:13.383761+00
+159,Ananya aur Priya kal college canteen me lunch discuss karengi,hinglish,college,2026-10-30 19:41:13.383761+00
+160,Vikram aur Tanvi kal weekend trip ke tickets book karenge,hinglish,travel,2026-10-30 19:41:13.383761+00

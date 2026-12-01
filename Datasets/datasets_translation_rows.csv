@@ -1,0 +1,171 @@
+id,sentence_id,hinglish_text,english_translation,category,created_at
+1,1,Mujhe kal college jaana hai bro,"I have to go to college tomorrow, bro.",college,2026-10-29 18:50:46.015894+00
+2,2,Yaar ye movie bahut acchi thi,"Friend, this movie was really good.",entertainment,2026-10-29 18:50:46.015894+00
+3,3,I have exam kal so I am studying,"I have an exam tomorrow, so I am studying.",academic,2026-10-29 18:50:46.015894+00
+4,4,Mera laptop slow hai but theek ho jayega,"My laptop is slow, but it will be fine.",tech,2026-10-29 18:50:46.015894+00
+5,5,Rahul kal Delhi office jayega,Rahul will go to the Delhi office tomorrow.,daily_life,2026-10-29 18:50:46.015894+00
+6,6,Yaar aaj ka lecture bahut boring tha,"Bro, today's lecture was very boring.",college,2026-10-29 18:50:46.015894+00
+7,7,Please mujhe help karo assignment me,Please help me with the assignment.,academic,2026-10-29 18:50:46.015894+00
+8,8,Main assignment complete kar raha hoon,I am completing the assignment.,academic,2026-10-29 18:50:46.015894+00
+9,9,Today class bahut boring thi,Today's class was very boring.,college,2026-10-29 18:50:46.015894+00
+10,10,Bro can you send notes,"Bro, can you send the notes?",college,2026-10-29 18:50:46.015894+00
+11,11,Priya aur Amit Mumbai gaye the vacation pe,Priya and Amit had gone to Mumbai for vacation.,travel,2026-10-29 18:50:46.015894+00
+12,12,Kal subah 9 baje meeting hai TCS ke office me,There is a meeting tomorrow morning at 9 AM in the TCS office.,workplace,2026-10-29 18:50:46.015894+00
+13,13,Aapka naam kya hai,What is your name?,general,2026-10-29 18:50:46.015894+00
+14,14,Kahan ja rahe ho tum sab,Where are you all going?,general,2026-10-29 18:50:46.015894+00
+15,15,Mujhe bhook lag rahi hai kuch khana hai,"I am feeling hungry, I want to eat something.",daily_life,2026-10-29 18:50:46.015894+00
+16,16,Zomato se pizza order kar do,Order a pizza from Zomato.,food,2026-10-29 18:50:46.015894+00
+17,17,Main abhi raste me hoon thodi der me pahuchunga,"I am on the way right now, I will reach in a while.",travel,2026-10-29 18:50:46.015894+00
+18,18,Ye baat mujhe bilkul samajh nahi aayi,I didn't understand this at all.,general,2026-10-29 18:50:46.015894+00
+19,19,Aaj mausam bahut accha aur suhana hai,The weather is very pleasant and nice today.,weather,2026-10-29 18:50:46.015894+00
+20,20,Kya tum mere saath chaloge,Will you come with me?,general,2026-10-29 18:50:46.015894+00
+21,21,Phone switch off ho gaya tha charge nahi tha,The phone was switched off because it had no charge.,tech,2026-10-29 18:50:46.015894+00
+22,22,Main thak gaya hoon thoda aaram karna chahta hoon,"I am tired, I want to take some rest.",daily_life,2026-10-29 18:50:46.015894+00
+23,23,Kal time par aana mat bhoolna,Don't forget to come on time tomorrow.,general,2026-10-29 18:50:46.015894+00
+24,24,Ye project deadline Friday ko hai,The deadline for this project is on Friday.,academic,2026-10-29 18:50:46.015894+00
+25,25,Bhai sun ek urgent kaam hai tera,"Bro listen, I have an urgent piece of work for you.",casual,2026-10-29 18:50:46.015894+00
+26,26,Hum kal shaam ko milte hain cafe me,Let's meet tomorrow evening at the cafe.,social,2026-10-29 18:50:46.015894+00
+27,27,Usne mujhe kal party me invite kiya tha,He had invited me to the party yesterday.,social,2026-10-29 18:50:46.015894+00
+28,28,Wifi connect nahi ho raha internet slow hai,"Wifi is not connecting, the internet is slow.",tech,2026-10-29 18:50:46.015894+00
+29,29,Chalo canteen chalte hain chai peene,Let's go to the canteen to have tea.,college,2026-10-29 18:50:46.015894+00
+30,30,Bhai traffic me phasa hua hoon late ho jaunga,"Bro, I am stuck in traffic, I will be late.",travel,2026-10-29 18:50:46.015894+00
+31,31,Mera resume review kar doge kya,Could you please review my resume?,career,2026-10-29 18:50:46.015894+00
+32,32,Train do ghante late chal rahi hai,The train is running two hours late.,travel,2026-10-29 18:50:46.015894+00
+33,33,Mujhe coding sikhni hai kahan se start karu,"I want to learn coding, where should I start?",tech,2026-10-29 18:50:46.015894+00
+34,34,Ye question exam me pakka aayega,This question will definitely come in the exam.,academic,2026-10-29 18:50:46.015894+00
+35,35,Kya plan hai aaj shaam ka,What is the plan for this evening?,social,2026-10-29 18:50:46.015894+00
+36,36,Maine already fees pay kar di hai,I have already paid the fees.,college,2026-10-29 18:50:46.015894+00
+37,37,Attendance short ho gayi hai ab kya karein,"Attendance is short, what should we do now?",college,2026-10-29 18:50:46.015894+00
+38,38,Subah jaldi uthna mushkil hota hai,Waking up early in the morning is difficult.,daily_life,2026-10-29 18:50:46.015894+00
+39,39,Library me chup raho shor mat machao,"Keep quiet in the library, do not make noise.",college,2026-10-29 18:50:46.015894+00
+40,40,Yeh gaana sunkar bahut accha lagta hai,Listening to this song feels very nice.,entertainment,2026-10-29 18:50:46.015894+00
+41,41,Tumhe ye dress kahan se mili,Where did you get this dress from?,shopping,2026-10-29 18:50:46.015894+00
+42,42,Hum agle hafte Goa trip pe ja rahe hain,We are going on a trip to Goa next week.,travel,2026-10-29 18:50:46.015894+00
+43,43,Khana thanda ho gaya garam kar lo,"The food has gone cold, please heat it up.",food,2026-10-29 18:50:46.015894+00
+44,44,Mujhe call back karna free hoke,Call me back when you get free.,casual,2026-10-29 18:50:46.015894+00
+45,45,Main naya phone khareedne ki soch raha hoon,I am thinking of buying a new phone.,shopping,2026-10-29 18:50:46.015894+00
+46,46,Apna roll number attendance sheet me likh do,Write your roll number on the attendance sheet.,college,2026-10-29 18:50:46.015894+00
+47,47,Match kaun jeeta kal raat ko,Who won the match last night?,sports,2026-10-29 18:50:46.015894+00
+48,48,Mera wallet ghar par chhoot gaya,I left my wallet at home.,daily_life,2026-10-29 18:50:46.015894+00
+49,49,Presentation slides ready hain,The presentation slides are ready.,academic,2026-10-29 18:50:46.015894+00
+50,50,Sab theek ho jayega tension mat lo,"Everything will be fine, don't worry.",supportive,2026-10-29 18:50:46.015894+00
+51,51,Bhai thoda discount mil sakta hai kya,"Bro, is it possible to get some discount?",shopping,2026-10-29 18:50:46.015894+00
+52,52,Mera head ache kar raha hai dava leni padegi,"My head is aching, I will have to take medicine.",health,2026-10-29 18:50:46.015894+00
+53,53,Light chali gayi generator on karo,"The power went out, turn on the generator.",daily_life,2026-10-29 18:50:46.015894+00
+54,54,Interview clear ho gaya offer letter aa gaya,The interview was cleared and the offer letter has arrived.,career,2026-10-29 18:50:46.015894+00
+55,55,Room bahut ganda hai saaf karna padega,"The room is very dirty, it needs to be cleaned.",daily_life,2026-10-29 18:50:46.015894+00
+171,56,Tejas kal college jaana chahta hai,Tejas wants to go to college tomorrow.,college,2026-10-30 19:41:13.383761+00
+172,57,Tejas ne code me saare bugs fix kar diye,Tejas fixed all the bugs in the code.,tech,2026-10-30 19:41:13.383761+00
+173,58,Tejas aur Preetham kal Delhi office jayenge,Tejas and Preetham will go to the Delhi office tomorrow.,workplace,2026-10-30 19:41:13.383761+00
+174,59,Tejas kal subah 10 baje library me milega,Tejas will meet in the library tomorrow morning at 10 AM.,academic,2026-10-30 19:41:13.383761+00
+175,60,Tejas ne assignment complete kar liya hai,Tejas has completed the assignment.,academic,2026-10-30 19:41:13.383761+00
+176,61,Preetham kal interview ke liye prepare kar raha hai,Preetham is preparing for the interview tomorrow.,career,2026-10-30 19:41:13.383761+00
+177,62,Preetham ka laptop fast chal raha hai,Preetham's laptop is running fast.,tech,2026-10-30 19:41:13.383761+00
+178,63,Preetham aur Shivani kal Bangalore jayenge,Preetham and Shivani will go to Bangalore tomorrow.,travel,2026-10-30 19:41:13.383761+00
+179,64,Preetham kal shaam ko Starbucks me milega,Preetham will meet at Starbucks tomorrow evening.,daily_life,2026-10-30 19:41:13.383761+00
+180,65,Preetham ne hackathon me first prize jeeta,Preetham won the first prize in the hackathon.,tech,2026-10-30 19:41:13.383761+00
+181,66,Shivani kal subah presentation deliver karegi,Shivani will deliver the presentation tomorrow morning.,academic,2026-10-30 19:41:13.383761+00
+182,67,Shivani ko Microsoft se offer letter mil gaya,Shivani received an offer letter from Microsoft.,career,2026-10-30 19:41:13.383761+00
+183,68,Shivani aur Shagun kal Connaught Place jayengi,Shivani and Shagun will go to Connaught Place tomorrow.,travel,2026-10-30 19:41:13.383761+00
+184,69,Shivani ne notes group me bhej diye hain,Shivani has sent the notes in the group.,college,2026-10-30 19:41:13.383761+00
+185,70,Shivani kal lab session attend karegi,Shivani will attend the lab session tomorrow.,academic,2026-10-30 19:41:13.383761+00
+186,71,Shagun kal subah 9 baje office pahuchegi,Shagun will reach the office tomorrow morning at 9 AM.,workplace,2026-10-30 19:41:13.383761+00
+187,72,Shagun ne naya laptop khareeda kal,Shagun bought a new laptop yesterday.,tech,2026-10-30 19:41:13.383761+00
+188,73,Shagun aur Parth kal library me study karenge,Shagun and Parth will study in the library tomorrow.,academic,2026-10-30 19:41:13.383761+00
+189,74,Shagun ne Zomato se food order kiya,Shagun ordered food from Zomato.,food,2026-10-30 19:41:13.383761+00
+190,75,Shagun kal exam ke liye notes read kar rahi hai,Shagun is reading the notes for the exam tomorrow.,college,2026-10-30 19:41:13.383761+00
+191,76,Parth kal Wankhede Stadium me match dekhega,Parth will watch the match at Wankhede Stadium tomorrow.,entertainment,2026-10-30 19:41:13.383761+00
+192,77,Parth aur Tejas kal tech fest me participate karenge,Parth and Tejas will participate in the tech fest tomorrow.,college,2026-10-30 19:41:13.383761+00
+193,78,Parth ne Flipkart se shoes order kiye the,Parth had ordered shoes from Flipkart.,daily_life,2026-10-30 19:41:13.383761+00
+194,79,Parth kal subah gym jayega time par,Parth will go to the gym on time tomorrow morning.,daily_life,2026-10-30 19:41:13.383761+00
+195,80,Parth ka presentation bohot accha tha,Parth's presentation was very good.,academic,2026-10-30 19:41:13.383761+00
+196,81,"Tejas, Preetham aur Parth kal canteen me milenge","Tejas, Preetham, and Parth will meet in the canteen tomorrow.",college,2026-10-30 19:41:13.383761+00
+197,82,Shivani aur Shagun kal exam ke baad movie dekhengi,Shivani and Shagun will watch a movie after the exam tomorrow.,entertainment,2026-10-30 19:41:13.383761+00
+198,83,Tejas aur Shivani ne AI model optimize kar diya,Tejas and Shivani optimized the AI model.,tech,2026-10-30 19:41:13.383761+00
+199,84,Preetham aur Shagun kal metro se travel karenge,Preetham and Shagun will travel by metro tomorrow.,travel,2026-10-30 19:41:13.383761+00
+200,85,"Tejas, Preetham, Shivani, Shagun aur Parth kal project discuss karenge","Tejas, Preetham, Shivani, Shagun, and Parth will discuss the project tomorrow.",academic,2026-10-30 19:41:13.383761+00
+201,86,Aapka project presentation kaisa raha,How was your project presentation?,academic,2026-10-30 19:41:13.383761+00
+202,87,Kal subah meeting kitne baje start hogi,What time will the meeting start tomorrow morning?,workplace,2026-10-30 19:41:13.383761+00
+203,88,Mujhe thoda paani aur chai chahiye,I want some water and tea.,food,2026-10-30 19:41:13.383761+00
+204,89,Mera code successfully compile ho gaya hai,My code has compiled successfully.,tech,2026-10-30 19:41:13.383761+00
+205,90,Train do ghante late chal rahi hai,The train is running two hours late.,travel,2026-10-30 19:41:13.383761+00
+206,91,Main assignment submit karne ja raha hoon,I am going to submit the assignment.,academic,2026-10-30 19:41:13.383761+00
+207,92,Kal subah 9 baje alarm set kar do,Set an alarm for 9 AM tomorrow morning.,daily_life,2026-10-30 19:41:13.383761+00
+208,93,Wifi disconnect ho gaya dobara connect karo,"Wifi got disconnected, please connect again.",tech,2026-10-30 19:41:13.383761+00
+209,94,Mausam bohot suhana aur accha hai,The weather is very pleasant and nice.,daily_life,2026-10-30 19:41:13.383761+00
+210,95,Tension mat lo sab theek ho jayega,"Don't worry, everything will be fine.",supportive,2026-10-30 19:41:13.383761+00
+211,96,Kahan ja rahe ho tum sab abhi,Where are you all going right now?,general,2026-10-30 19:41:13.383761+00
+212,97,Aaj ki class bohot informative thi,Today's class was very informative.,college,2026-10-30 19:41:13.383761+00
+213,98,Mera phone charge nahi ho raha,My phone is not charging.,tech,2026-10-30 19:41:13.383761+00
+214,99,Agle Monday ko hum sab Goa jayenge,All of us will go to Goa next Monday.,travel,2026-10-30 19:41:13.383761+00
+215,100,Bhai notes send kar do jaldi,"Bro, please send the notes quickly.",college,2026-10-30 19:41:13.383761+00
+216,101,Interview clear ho gaya offer letter aa gaya,The interview was cleared and the offer letter arrived.,career,2026-10-30 19:41:13.383761+00
+217,102,Khana bohot tasty aur fresh tha,The food was very tasty and fresh.,food,2026-10-30 19:41:13.383761+00
+218,103,Traffic itna zyada tha ki late ho gaya,There was so much traffic that I got late.,travel,2026-10-30 19:41:13.383761+00
+219,104,Kal shaam ko coffee pe milte hain,Let's meet for coffee tomorrow evening.,daily_life,2026-10-30 19:41:13.383761+00
+220,105,Finally semester exams khatam ho gaye,"Finally, the semester exams are over.",college,2026-10-30 19:41:13.383761+00
+221,106,Rohan kal subah 10 baje office presentation dega,Rohan will give the office presentation tomorrow morning at 10 AM.,workplace,2026-10-30 19:41:13.383761+00
+222,107,Rohan ne code me saare bugs successfully resolve kar diye,Rohan successfully resolved all bugs in the code.,tech,2026-10-30 19:41:13.383761+00
+223,108,Rohan aur Ananya kal IIT campus me milenge,Rohan and Ananya will meet on the IIT campus tomorrow.,college,2026-10-30 19:41:13.383761+00
+224,109,Ananya ne Amazon se nayi design book order ki hai,Ananya has ordered a new design book from Amazon.,shopping,2026-10-30 19:41:13.383761+00
+225,110,Ananya kal subah train se Jaipur jayegi,Ananya will go to Jaipur by train tomorrow morning.,travel,2026-10-30 19:41:13.383761+00
+226,111,Ananya ka portfolio bohot creative aur stylish hai,Ananya's portfolio is very creative and stylish.,career,2026-10-30 19:41:13.383761+00
+227,112,Kabir kal sham ko cafe me Priya se milega,Kabir will meet Priya at the cafe tomorrow evening.,daily_life,2026-10-30 19:41:13.383761+00
+228,113,Kabir ne hackathon me first prize jeeta,Kabir won the first prize in the hackathon.,tech,2026-10-30 19:41:13.383761+00
+229,114,Kabir kal morning me gym jayega,Kabir will go to the gym tomorrow morning.,fitness,2026-10-30 19:41:13.383761+00
+230,115,Priya kal doctor ke paas appointment ke liye jayegi,Priya will go to the doctor for an appointment tomorrow.,health,2026-10-30 19:41:13.383761+00
+231,116,Priya ne delicious cake bake kiya dosto ke liye,Priya baked a delicious cake for her friends.,food,2026-10-30 19:41:13.383761+00
+232,117,Priya aur Kabir kal library me project discuss karenge,Priya and Kabir will discuss the project in the library tomorrow.,academic,2026-10-30 19:41:13.383761+00
+233,118,Vikram kal subah Bangalore ke liye flight pakdega,Vikram will catch a flight to Bangalore tomorrow morning.,travel,2026-10-30 19:41:13.383761+00
+234,119,Vikram ko Infosys se official offer letter mil gaya,Vikram received the official offer letter from Infosys.,career,2026-10-30 19:41:13.383761+00
+235,120,Vikram aur Tanvi kal Bandra me dinner karenge,Vikram and Tanvi will have dinner in Bandra tomorrow.,food,2026-10-30 19:41:13.383761+00
+236,121,Tanvi ne coding assignment time par submit kar diya,Tanvi submitted the coding assignment on time.,academic,2026-10-30 19:41:13.383761+00
+237,122,Tanvi kal subah client call attend karegi,Tanvi will attend the client call tomorrow morning.,workplace,2026-10-30 19:41:13.383761+00
+238,123,Tanvi ne online shopping se stylish dress khareedi,Tanvi bought a stylish dress through online shopping.,shopping,2026-10-30 19:41:13.383761+00
+239,124,Arjun kal cricket practice ke liye ground jayega,Arjun will go to the ground for cricket practice tomorrow.,sports,2026-10-30 19:41:13.383761+00
+240,125,Arjun aur Rohit kal movie dekhne PVR cinema jayenge,Arjun and Rohit will go to PVR cinema to watch a movie tomorrow.,entertainment,2026-10-30 19:41:13.383761+00
+241,126,Arjun ne college fest ke liye sponsorship arrange ki,Arjun arranged sponsorship for the college fest.,college,2026-10-30 19:41:13.383761+00
+242,127,Divya ne apna machine learning research paper submit kar diya,Divya submitted her machine learning research paper.,academic,2026-10-30 19:41:13.383761+00
+243,128,Divya kal dopahar me library me study karegi,Divya will study in the library tomorrow afternoon.,academic,2026-10-30 19:41:13.383761+00
+244,129,Divya aur Neha kal coffee shop me milengi,Divya and Neha will meet at the coffee shop tomorrow.,daily_life,2026-10-30 19:41:13.383761+00
+245,130,Sameer kal shaam ko dost ke sath dinner karega,Sameer will have dinner with a friend tomorrow evening.,food,2026-10-30 19:41:13.383761+00
+246,131,Sameer ne naya mechanical keyboard purchase kiya,Sameer purchased a new mechanical keyboard.,tech,2026-10-30 19:41:13.383761+00
+247,132,Sameer kal morning me Delhi metro se Gurgaon jayega,Sameer will go to Gurgaon by Delhi metro tomorrow morning.,travel,2026-10-30 19:41:13.383761+00
+248,133,Neha ka internet connection reconnect ho gaya hai,Neha's internet connection has reconnected.,tech,2026-10-30 19:41:13.383761+00
+249,134,Neha kal subah 9 baje office report karegi,Neha will report to the office tomorrow morning at 9 AM.,workplace,2026-10-30 19:41:13.383761+00
+250,135,Neha aur Sanya kal shopping mall me milengi,Neha and Sanya will meet at the shopping mall tomorrow.,daily_life,2026-10-30 19:41:13.383761+00
+251,136,Rohit kal sham ko football match khelega,Rohit will play a football match tomorrow evening.,sports,2026-10-30 19:41:13.383761+00
+252,137,Rohit ne online new gaming mouse order kiya,Rohit ordered a new gaming mouse online.,shopping,2026-10-30 19:41:13.383761+00
+253,138,Rohit aur Arjun kal college auditorium me seminar attend karenge,Rohit and Arjun will attend the seminar in the college auditorium tomorrow.,college,2026-10-30 19:41:13.383761+00
+254,139,Sanya kal classical dance performance deliver karegi,Sanya will deliver a classical dance performance tomorrow.,entertainment,2026-10-30 19:41:13.383761+00
+255,140,Sanya ne Uber cab book ki airport ke liye,Sanya booked an Uber cab for the airport.,travel,2026-10-30 19:41:13.383761+00
+256,141,Sanya aur Tara kal evening me terrace pe walk karengi,Sanya and Tara will walk on the terrace tomorrow evening.,daily_life,2026-10-30 19:41:13.383761+00
+257,142,Kartik kal morning me startup meeting schedule karega,Kartik will schedule the startup meeting tomorrow morning.,workplace,2026-10-30 19:41:13.383761+00
+258,143,Kartik ne new smartphone unbox kiya kal,Kartik unboxed a new smartphone yesterday.,tech,2026-10-30 19:41:13.383761+00
+259,144,Kartik aur Tara kal India Gate ghoomne jayenge,Kartik and Tara will go sightseeing at India Gate tomorrow.,travel,2026-10-30 19:41:13.383761+00
+260,145,Tara kal AI workshop me certificate receive karegi,Tara will receive a certificate in the AI workshop tomorrow.,academic,2026-10-30 19:41:13.383761+00
+261,146,Tara ne Swiggy se Chinese dinner order kiya,Tara ordered Chinese dinner from Swiggy.,food,2026-10-30 19:41:13.383761+00
+262,147,Tara aur Divya kal exam syllabus revise karengi,Tara and Divya will revise the exam syllabus tomorrow.,academic,2026-10-30 19:41:13.383761+00
+263,148,Aditya kal subah railway station pe ticket book karega,Aditya will book a ticket at the railway station tomorrow morning.,travel,2026-10-30 19:41:13.383761+00
+264,149,Aditya ne new software repository create ki GitHub pe,Aditya created a new software repository on GitHub.,tech,2026-10-30 19:41:13.383761+00
+265,150,Aditya aur Megha kal Connaught Place me lunch karenge,Aditya and Megha will have lunch in Connaught Place tomorrow.,food,2026-10-30 19:41:13.383761+00
+266,151,Megha kal subah bank jakar cheque deposit karegi,Megha will go to the bank tomorrow morning and deposit the cheque.,finance,2026-10-30 19:41:13.383761+00
+267,152,Megha ne online yoga class attend ki,Megha attended the online yoga class.,fitness,2026-10-30 19:41:13.383761+00
+268,153,Megha aur Simran kal metro station pe wait karengi,Megha and Simran will wait at the metro station tomorrow.,travel,2026-10-30 19:41:13.383761+00
+269,154,Simran kal shaam ko Golden Temple visit karegi,Simran will visit Golden Temple tomorrow evening.,travel,2026-10-30 19:41:13.383761+00
+270,155,Simran ne poetry recitation contest jeeta,Simran won the poetry recitation contest.,entertainment,2026-10-30 19:41:13.383761+00
+271,156,Simran aur Varun kal IT park me interview denge,Simran and Varun will give interviews in the IT park tomorrow.,career,2026-10-30 19:41:13.383761+00
+272,157,Varun kal subah car servicing center jayega,Varun will go to the car servicing center tomorrow morning.,daily_life,2026-10-30 19:41:13.383761+00
+273,158,Varun ne latest graphic novel read karna start kiya,Varun started reading the latest graphic novel.,daily_life,2026-10-30 19:41:13.383761+00
+274,159,Varun aur Karan kal gym me workout karenge,Varun and Karan will work out in the gym tomorrow.,fitness,2026-10-30 19:41:13.383761+00
+275,160,Karan kal subah 10 baje Wipro office jayega,Karan will go to Wipro office tomorrow morning at 10 AM.,workplace,2026-10-30 19:41:13.383761+00
+276,161,Karan ne backend database query optimize kar di,Karan optimized the backend database query.,tech,2026-10-30 19:41:13.383761+00
+277,162,Karan aur Deepak kal shaam ko marine drive pe walk karenge,Karan and Deepak will walk on Marine Drive tomorrow evening.,travel,2026-10-30 19:41:13.383761+00
+278,163,Deepak ne TCS me new role start kiya last month,Deepak started a new role at TCS last month.,career,2026-10-30 19:41:13.383761+00
+279,164,Alok kal subah Vande Bharat train se travel karega,Alok will travel by Vande Bharat train tomorrow morning.,travel,2026-10-30 19:41:13.383761+00
+280,165,Swati kal afternoon me Taj Mahal visit karegi,Swati will visit Taj Mahal tomorrow afternoon.,travel,2026-10-30 19:41:13.383761+00
+281,166,Anjali ne tech conference me speech deliver ki,Anjali delivered a speech at the tech conference.,workplace,2026-10-30 19:41:13.383761+00
+282,167,Yash ne kal afternoon me fresh ice cream order ki,Yash ordered fresh ice cream yesterday afternoon.,food,2026-10-30 19:41:13.383761+00
+283,168,Tushar kal evening me networking event attend karega,Tushar will attend the networking event tomorrow evening.,career,2026-10-30 19:41:13.383761+00
+284,169,Payal ne kal electric scooter test ride kiya,Payal took a test ride of the electric scooter yesterday.,daily_life,2026-10-30 19:41:13.383761+00
+285,170,Abhishek aur Mansi kal museum visit karenge,Abhishek and Mansi will visit the museum tomorrow.,travel,2026-10-30 19:41:13.383761+00

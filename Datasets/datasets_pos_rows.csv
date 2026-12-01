@@ -1,0 +1,126 @@
+id,token_id,token,pos_tag,language,example_sentence,created_at
+1,1,Tejas,PROPN,Hindi,Tejas kal college aayega,2026-10-30 19:41:13.383761+00
+2,2,kal,ADV,Hindi,Tejas kal college aayega,2026-10-30 19:41:13.383761+00
+3,3,college,NOUN,English,Tejas kal college aayega,2026-10-30 19:41:13.383761+00
+4,4,aayega,VERB,Hindi,Tejas kal college aayega,2026-10-30 19:41:13.383761+00
+5,5,Preetham,PROPN,Hindi,Preetham ne assignment complete kiya,2026-10-30 19:41:13.383761+00
+6,6,ne,ADP,Hindi,Preetham ne assignment complete kiya,2026-10-30 19:41:13.383761+00
+7,7,assignment,NOUN,English,Preetham ne assignment complete kiya,2026-10-30 19:41:13.383761+00
+8,8,complete,VERB,English,Preetham ne assignment complete kiya,2026-10-30 19:41:13.383761+00
+9,9,kiya,VERB,Hindi,Preetham ne assignment complete kiya,2026-10-30 19:41:13.383761+00
+10,10,Shivani,PROPN,Hindi,Shivani bohot acchi student hai,2026-10-30 19:41:13.383761+00
+11,11,bohot,ADV,Hindi,Shivani bohot acchi student hai,2026-10-30 19:41:13.383761+00
+12,12,acchi,ADJ,Hindi,Shivani bohot acchi student hai,2026-10-30 19:41:13.383761+00
+13,13,student,NOUN,English,Shivani bohot acchi student hai,2026-10-30 19:41:13.383761+00
+14,14,hai,AUX,Hindi,Shivani bohot acchi student hai,2026-10-30 19:41:13.383761+00
+15,15,Shagun,PROPN,Hindi,Shagun kal subah Delhi jayegi,2026-10-30 19:41:13.383761+00
+16,16,subah,ADV,Hindi,Shagun kal subah Delhi jayegi,2026-10-30 19:41:13.383761+00
+17,17,Delhi,PROPN,Hindi,Shagun kal subah Delhi jayegi,2026-10-30 19:41:13.383761+00
+18,18,jayegi,VERB,Hindi,Shagun kal subah Delhi jayegi,2026-10-30 19:41:13.383761+00
+19,19,Parth,PROPN,Hindi,Parth cricket match dekh raha hai,2026-10-30 19:41:13.383761+00
+20,20,cricket,NOUN,English,Parth cricket match dekh raha hai,2026-10-30 19:41:13.383761+00
+21,21,match,NOUN,English,Parth cricket match dekh raha hai,2026-10-30 19:41:13.383761+00
+22,22,dekh,VERB,Hindi,Parth cricket match dekh raha hai,2026-10-30 19:41:13.383761+00
+23,23,raha,AUX,Hindi,Parth cricket match dekh raha hai,2026-10-30 19:41:13.383761+00
+24,24,Mujhe,PRON,Hindi,Mujhe kal exam dena hai,2026-10-30 19:41:13.383761+00
+25,25,exam,NOUN,English,Mujhe kal exam dena hai,2026-10-30 19:41:13.383761+00
+26,26,dena,VERB,Hindi,Mujhe kal exam dena hai,2026-10-30 19:41:13.383761+00
+27,27,Mera,PRON,Hindi,Mera laptop slow hai,2026-10-30 19:41:13.383761+00
+28,28,laptop,NOUN,English,Mera laptop slow hai,2026-10-30 19:41:13.383761+00
+29,29,slow,ADJ,English,Mera laptop slow hai,2026-10-30 19:41:13.383761+00
+30,30,Ye,PRON,Hindi,Ye movie sach me bahut acchi thi,2026-10-30 19:41:13.383761+00
+31,31,movie,NOUN,English,Ye movie sach me bahut acchi thi,2026-10-30 19:41:13.383761+00
+32,32,sach,NOUN,Hindi,Ye movie sach me bahut acchi thi,2026-10-30 19:41:13.383761+00
+33,33,me,ADP,Hindi,Ye movie sach me bahut acchi thi,2026-10-30 19:41:13.383761+00
+34,34,bahut,ADV,Hindi,Ye movie sach me bahut acchi thi,2026-10-30 19:41:13.383761+00
+35,35,thi,AUX,Hindi,Ye movie sach me bahut acchi thi,2026-10-30 19:41:13.383761+00
+36,36,Hum,PRON,Hindi,Hum sab kal Goa jayenge,2026-10-30 19:41:13.383761+00
+37,37,sab,PRON,Hindi,Hum sab kal Goa jayenge,2026-10-30 19:41:13.383761+00
+38,38,Goa,PROPN,Hindi,Hum sab kal Goa jayenge,2026-10-30 19:41:13.383761+00
+39,39,jayenge,VERB,Hindi,Hum sab kal Goa jayenge,2026-10-30 19:41:13.383761+00
+40,40,Khana,NOUN,Hindi,Khana bilkul accha nahi tha,2026-10-30 19:41:13.383761+00
+41,41,bilkul,ADV,Hindi,Khana bilkul accha nahi tha,2026-10-30 19:41:13.383761+00
+42,42,accha,ADJ,Hindi,Khana bilkul accha nahi tha,2026-10-30 19:41:13.383761+00
+43,43,nahi,PART,Hindi,Khana bilkul accha nahi tha,2026-10-30 19:41:13.383761+00
+44,44,tha,AUX,Hindi,Khana bilkul accha nahi tha,2026-10-30 19:41:13.383761+00
+45,45,Zomato,PROPN,English,Zomato se pizza order karo,2026-10-30 19:41:13.383761+00
+46,46,se,ADP,Hindi,Zomato se pizza order karo,2026-10-30 19:41:13.383761+00
+47,47,pizza,NOUN,English,Zomato se pizza order karo,2026-10-30 19:41:13.383761+00
+48,48,order,VERB,English,Zomato se pizza order karo,2026-10-30 19:41:13.383761+00
+49,49,karo,VERB,Hindi,Zomato se pizza order karo,2026-10-30 19:41:13.383761+00
+50,50,Bhai,NOUN,Hindi,Bhai please help karo assignment me,2026-10-30 19:41:13.383761+00
+51,51,please,INTJ,English,Bhai please help karo assignment me,2026-10-30 19:41:13.383761+00
+52,52,help,VERB,English,Bhai please help karo assignment me,2026-10-30 19:41:13.383761+00
+53,53,Rohan,PROPN,Hindi,Rohan ne code review complete kiya,2026-10-30 19:41:13.383761+00
+54,54,code,NOUN,English,Rohan ne code review complete kiya,2026-10-30 19:41:13.383761+00
+55,55,review,NOUN,English,Rohan ne code review complete kiya,2026-10-30 19:41:13.383761+00
+56,56,Ananya,PROPN,Hindi,Ananya kal presentation deliver karegi,2026-10-30 19:41:13.383761+00
+57,57,presentation,NOUN,English,Ananya kal presentation deliver karegi,2026-10-30 19:41:13.383761+00
+58,58,deliver,VERB,English,Ananya kal presentation deliver karegi,2026-10-30 19:41:13.383761+00
+59,59,karegi,VERB,Hindi,Ananya kal presentation deliver karegi,2026-10-30 19:41:13.383761+00
+60,60,Kabir,PROPN,Hindi,Kabir hackathon jeet gaya,2026-10-30 19:41:13.383761+00
+61,61,hackathon,NOUN,English,Kabir hackathon jeet gaya,2026-10-30 19:41:13.383761+00
+62,62,jeet,VERB,Hindi,Kabir hackathon jeet gaya,2026-10-30 19:41:13.383761+00
+63,63,gaya,AUX,Hindi,Kabir hackathon jeet gaya,2026-10-30 19:41:13.383761+00
+64,64,Priya,PROPN,Hindi,Priya ne delicious cake banaya,2026-10-30 19:41:13.383761+00
+65,65,delicious,ADJ,English,Priya ne delicious cake banaya,2026-10-30 19:41:13.383761+00
+66,66,cake,NOUN,English,Priya ne delicious cake banaya,2026-10-30 19:41:13.383761+00
+67,67,banaya,VERB,Hindi,Priya ne delicious cake banaya,2026-10-30 19:41:13.383761+00
+68,68,Vikram,PROPN,Hindi,Vikram Bangalore office me kaam karta hai,2026-10-30 19:41:13.383761+00
+69,69,Bangalore,PROPN,Hindi,Vikram Bangalore office me kaam karta hai,2026-10-30 19:41:13.383761+00
+70,70,office,NOUN,English,Vikram Bangalore office me kaam karta hai,2026-10-30 19:41:13.383761+00
+71,71,kaam,NOUN,Hindi,Vikram Bangalore office me kaam karta hai,2026-10-30 19:41:13.383761+00
+72,72,karta,VERB,Hindi,Vikram Bangalore office me kaam karta hai,2026-10-30 19:41:13.383761+00
+73,73,Tanvi,PROPN,Hindi,Tanvi bohot inspiring speaker hai,2026-10-30 19:41:13.383761+00
+74,74,inspiring,ADJ,English,Tanvi bohot inspiring speaker hai,2026-10-30 19:41:13.383761+00
+75,75,speaker,NOUN,English,Tanvi bohot inspiring speaker hai,2026-10-30 19:41:13.383761+00
+76,76,Arjun,PROPN,Hindi,Arjun fast bowling karta hai,2026-10-30 19:41:13.383761+00
+77,77,fast,ADJ,English,Arjun fast bowling karta hai,2026-10-30 19:41:13.383761+00
+78,78,bowling,NOUN,English,Arjun fast bowling karta hai,2026-10-30 19:41:13.383761+00
+79,79,Divya,PROPN,Hindi,Divya ne library se book issue karwayi,2026-10-30 19:41:13.383761+00
+80,80,library,NOUN,English,Divya ne library se book issue karwayi,2026-10-30 19:41:13.383761+00
+81,81,book,NOUN,English,Divya ne library se book issue karwayi,2026-10-30 19:41:13.383761+00
+82,82,issue,VERB,English,Divya ne library se book issue karwayi,2026-10-30 19:41:13.383761+00
+83,83,Sameer,PROPN,Hindi,Sameer kal metro se aayega,2026-10-30 19:41:13.383761+00
+84,84,metro,NOUN,English,Sameer kal metro se aayega,2026-10-30 19:41:13.383761+00
+85,85,Neha,PROPN,Hindi,Neha software engineer ban gayi,2026-10-30 19:41:13.383761+00
+86,86,software,NOUN,English,Neha software engineer ban gayi,2026-10-30 19:41:13.383761+00
+87,87,engineer,NOUN,English,Neha software engineer ban gayi,2026-10-30 19:41:13.383761+00
+88,88,ban,VERB,Hindi,Neha software engineer ban gayi,2026-10-30 19:41:13.383761+00
+89,89,gayi,AUX,Hindi,Neha software engineer ban gayi,2026-10-30 19:41:13.383761+00
+90,90,Rohit,PROPN,Hindi,Rohit cricket practice me busy hai,2026-10-30 19:41:13.383761+00
+91,91,practice,NOUN,English,Rohit cricket practice me busy hai,2026-10-30 19:41:13.383761+00
+92,92,busy,ADJ,English,Rohit cricket practice me busy hai,2026-10-30 19:41:13.383761+00
+93,93,Sanya,PROPN,Hindi,Sanya classical dance seekhti hai,2026-10-30 19:41:13.383761+00
+94,94,classical,ADJ,English,Sanya classical dance seekhti hai,2026-10-30 19:41:13.383761+00
+95,95,dance,NOUN,English,Sanya classical dance seekhti hai,2026-10-30 19:41:13.383761+00
+96,96,seekhti,VERB,Hindi,Sanya classical dance seekhti hai,2026-10-30 19:41:13.383761+00
+97,97,Kartik,PROPN,Hindi,Kartik ne electric car khareedi,2026-10-30 19:41:13.383761+00
+98,98,electric,ADJ,English,Kartik ne electric car khareedi,2026-10-30 19:41:13.383761+00
+99,99,car,NOUN,English,Kartik ne electric car khareedi,2026-10-30 19:41:13.383761+00
+100,100,khareedi,VERB,Hindi,Kartik ne electric car khareedi,2026-10-30 19:41:13.383761+00
+101,101,Tara,PROPN,Hindi,Tara AI workshop me participate karegi,2026-10-30 19:41:13.383761+00
+102,102,workshop,NOUN,English,Tara AI workshop me participate karegi,2026-10-30 19:41:13.383761+00
+103,103,participate,VERB,English,Tara AI workshop me participate karegi,2026-10-30 19:41:13.383761+00
+104,104,Aditya,PROPN,Hindi,Aditya marathon race jeet gaya,2026-10-30 19:41:13.383761+00
+105,105,marathon,NOUN,English,Aditya marathon race jeet gaya,2026-10-30 19:41:13.383761+00
+106,106,race,NOUN,English,Aditya marathon race jeet gaya,2026-10-30 19:41:13.383761+00
+107,107,Megha,PROPN,Hindi,Megha bank me cheque deposit karegi,2026-10-30 19:41:13.383761+00
+108,108,bank,NOUN,English,Megha bank me cheque deposit karegi,2026-10-30 19:41:13.383761+00
+109,109,cheque,NOUN,English,Megha bank me cheque deposit karegi,2026-10-30 19:41:13.383761+00
+110,110,deposit,VERB,English,Megha bank me cheque deposit karegi,2026-10-30 19:41:13.383761+00
+111,111,Simran,PROPN,Hindi,Simran kal Golden Temple jayegi,2026-10-30 19:41:13.383761+00
+112,112,Varun,PROPN,Hindi,Varun gaming console khareedega,2026-10-30 19:41:13.383761+00
+113,113,gaming,NOUN,English,Varun gaming console khareedega,2026-10-30 19:41:13.383761+00
+114,114,console,NOUN,English,Varun gaming console khareedega,2026-10-30 19:41:13.383761+00
+115,115,khareedega,VERB,Hindi,Varun gaming console khareedega,2026-10-30 19:41:13.383761+00
+116,116,Karan,PROPN,Hindi,Karan Wipro campus me interview dega,2026-10-30 19:41:13.383761+00
+117,117,campus,NOUN,English,Karan Wipro campus me interview dega,2026-10-30 19:41:13.383761+00
+118,118,interview,NOUN,English,Karan Wipro campus me interview dega,2026-10-30 19:41:13.383761+00
+119,119,dega,VERB,Hindi,Karan Wipro campus me interview dega,2026-10-30 19:41:13.383761+00
+120,120,Deepak,PROPN,Hindi,Deepak system architecture design karta hai,2026-10-30 19:41:13.383761+00
+121,121,architecture,NOUN,English,Deepak system architecture design karta hai,2026-10-30 19:41:13.383761+00
+122,122,design,VERB,English,Deepak system architecture design karta hai,2026-10-30 19:41:13.383761+00
+123,123,Alok,PROPN,Hindi,Alok train se travel karega,2026-10-30 19:41:13.383761+00
+124,124,Swati,PROPN,Hindi,Swati presentation deliver karegi,2026-10-30 19:41:13.383761+00
+125,125,Anjali,PROPN,Hindi,Anjali tech meet organize kar rahi hai,2026-10-30 19:41:13.383761+00

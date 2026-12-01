@@ -1,0 +1,8 @@
+id,title,text,feature,display_order,created_at
+1,Hinglish Code-Mix,Mujhe kal college jaana hai bro,all,1,2026-10-29 18:50:46.943158+00
+2,NER (Person + City + Office),Rahul kal Delhi office jayega,ner,2,2026-10-29 18:50:46.943158+00
+3,Negative Sentiment,Yaar aaj ka lecture bahut boring tha,sentiment,3,2026-10-29 18:50:46.943158+00
+4,Positive Sentiment,Ye movie sach me bahut acchi thi,sentiment,4,2026-10-29 18:50:46.943158+00
+5,Negated Sentiment,Khana bilkul accha nahi tha aur staff rude tha,sentiment,5,2026-10-29 18:50:46.943158+00
+6,Multi-Entity & Translation,Kal subah 9 baje meeting hai TCS ke office me,all,6,2026-10-29 18:50:46.943158+00
+7,Casual Chat Translation,Mera laptop slow hai but theek ho jayega,translation,7,2026-10-29 18:50:46.943158+00
