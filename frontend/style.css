@@ -57,26 +57,56 @@ body.dark-theme {
     --btn-primary-hover: #e4e4e7;
 }
 
-/* Light Theme */
+/* Light Theme (Syntactic Slate - Stitch Design System) */
 body.light-theme {
-    --bg-canvas: #fafafa;
+    --bg-canvas: #f4f6f9;
     --bg-surface: #ffffff;
-    --bg-surface-header: #f4f4f5;
-    --bg-recessed: #fafafa;
-    --bg-elevated: #f4f4f5;
-    --bg-hover: #e4e4e7;
+    --bg-surface-header: #f8fafc;
+    --bg-recessed: #f8fafc;
+    --bg-elevated: #f1f5f9;
+    --bg-hover: #e2e8f0;
 
-    --border-hairline: #e4e4e7;
-    --border-hover: #d4d4d8;
+    --border-hairline: #e2e8f0;
+    --border-hover: #cbd5e1;
 
-    --text-pure: #09090b;
-    --text-primary: #18181b;
-    --text-secondary: #52525b;
-    --text-muted: #71717a;
+    --text-pure: #0f172a;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
 
-    --btn-primary-bg: #09090b;
-    --btn-primary-text: #fafafa;
-    --btn-primary-hover: #27272a;
+    --btn-primary-bg: #0f172a;
+    --btn-primary-text: #ffffff;
+    --btn-primary-hover: #1e293b;
+
+    --cobalt: #2563eb;
+    --cobalt-hover: #1d4ed8;
+    --cobalt-soft: #eff6ff;
+    --cobalt-border: #bfdbfe;
+
+    /* High-contrast light syntax accents */
+    --blue: #1d4ed8;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+
+    --emerald: #047857;
+    --emerald-bg: #ecfdf5;
+    --emerald-border: #a7f3d0;
+
+    --amber: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+
+    --rose: #be123c;
+    --rose-bg: #fff1f2;
+    --rose-border: #fecdd3;
+
+    --cyan: #0e7490;
+    --cyan-bg: #ecfeff;
+    --cyan-border: #a5f3fc;
+
+    --violet: #6d28d9;
+    --violet-bg: #f5f3ff;
+    --violet-border: #ddd6fe;
 }
 
 *, *::before, *::after {
@@ -1268,6 +1298,132 @@ body.light-theme .moon-icon { display: block; }
 .toast.show {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* =========================================================
+   Light Mode Visual Refinements (Stitch Syntactic Slate)
+   ========================================================= */
+body.light-theme .sidebar,
+body.light-theme .top-bar {
+    background-color: #ffffff;
+}
+
+body.light-theme .brand-mono {
+    color: var(--cobalt);
+}
+
+body.light-theme .crumb-current {
+    color: var(--cobalt);
+    font-weight: 600;
+}
+
+body.light-theme .nav-item.active {
+    background-color: var(--cobalt-soft);
+    color: var(--cobalt-hover);
+    border-left-color: var(--cobalt);
+}
+
+body.light-theme .nav-item.active .nav-icon {
+    color: var(--cobalt);
+}
+
+body.light-theme .env-pill {
+    background-color: var(--emerald-bg);
+    border-color: var(--emerald-border);
+    color: var(--emerald);
+}
+
+body.light-theme .panel-card,
+body.light-theme .telemetry-card {
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+body.light-theme .textarea-wrapper {
+    background-color: #ffffff;
+}
+
+body.light-theme .primary-btn {
+    border: 1px solid #020617;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.12);
+}
+
+body.light-theme .primary-btn .btn-svg {
+    color: #60a5fa;
+}
+
+/* Distinct top accent strips & bars for Light Mode telemetry cards */
+body.light-theme .telemetry-card:nth-child(1) {
+    border-top: 2px solid #4f46e5;
+}
+body.light-theme .telemetry-card:nth-child(1) .telemetry-bar-fill {
+    background-color: #4f46e5;
+}
+
+body.light-theme .telemetry-card:nth-child(2) {
+    border-top: 2px solid #64748b;
+}
+body.light-theme .telemetry-card:nth-child(2) .telemetry-bar-marker {
+    background-color: #0f172a;
+}
+
+body.light-theme .telemetry-card:nth-child(3) {
+    border-top: 2px solid #10b981;
+}
+body.light-theme .telemetry-card:nth-child(3) .telemetry-bar-fill {
+    background-color: #10b981;
+}
+
+body.light-theme .telemetry-card:nth-child(4) {
+    border-top: 2px solid var(--cobalt);
+}
+body.light-theme .telemetry-card:nth-child(4) .telemetry-bar-fill {
+    background-color: var(--cobalt);
+}
+
+/* Light Mode Translation Diff Highlights */
+body.light-theme .diff-pane {
+    background-color: #ffffff;
+}
+
+body.light-theme .diff-box {
+    background-color: #f8fafc;
+}
+
+body.light-theme .diff-box-target {
+    background-color: #f0fdf4;
+    border-color: #bbf7d0;
+    color: #065f46;
+    font-weight: 500;
+}
+
+/* Light Mode Segmented Sentiment Track */
+body.light-theme .spectrum-bar {
+    background: linear-gradient(90deg, #ffe4e6 0%, #ffe4e6 34%, #f1f5f9 34%, #f1f5f9 66%, #d1fae5 66%, #d1fae5 100%);
+    border-color: #cbd5e1;
+}
+
+body.light-theme .spectrum-indicator {
+    background-color: #0f172a;
+    border: 2px solid #ffffff;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+}
+
+body.light-theme .signal-card {
+    background-color: #ffffff;
+}
+
+body.light-theme .sentiment-body,
+body.light-theme .ner-chip-strip,
+body.light-theme .pos-tokens-strip {
+    background-color: #ffffff;
+}
+
+body.light-theme .data-table tbody tr:nth-child(even) {
+    background-color: #fafbfc;
+}
+
+body.light-theme .data-table tbody tr:hover {
+    background-color: #f1f5f9;
 }
 
 /* Responsive Breakpoints */
